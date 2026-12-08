@@ -1,0 +1,321 @@
+# Pages CMS yönetim paneli ayarları — https://app.pagescms.org
+# Panelden yapılan her kayıt GitHub'a commit olarak gider ve site otomatik olarak yeniden yayınlanır.
+
+media:
+  input: content/media
+  output: /media
+content:
+  - name: posts
+    label: Yazılar ve Fikirler
+    type: collection
+    path: content/posts
+    filename: '{fields.slug}.md'
+    view:
+      fields:
+        - title
+        - category
+        - date
+        - lang
+      primary: title
+      sort:
+        - date
+        - title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Başlık (H1)
+        type: string
+        required: true
+      - name: slug
+        label: URL slug (örn. yapay-zeka-rehberi)
+        type: string
+        required: true
+      - name: lang
+        label: Dil
+        type: select
+        default: tr
+        options:
+          values:
+            - tr
+            - en
+      - name: translationKey
+        label: Çeviri anahtarı (TR ve EN sürümlerinde aynı değeri yazın; çeviri yoksa boş bırakın)
+        type: string
+      - name: date
+        label: Yayın tarihi
+        type: date
+        required: true
+      - name: updated
+        label: Güncelleme tarihi (isteğe bağlı)
+        type: date
+      - name: category
+        label: Kategori
+        type: select
+        required: true
+        options:
+          values:
+            - value: technology
+              label: Teknoloji
+            - value: ai
+              label: Yapay zekâ
+            - value: entrepreneurship
+              label: Dijital girişimcilik
+            - value: project-development
+              label: Proje geliştirme
+            - value: digital-world
+              label: Dijital dünya
+            - value: photography
+              label: Fotoğrafçılık ve görsel medya
+            - value: research
+              label: Kişisel araştırmalar ve fikirler
+      - name: description
+        label: Meta açıklaması / kısa özet (70–160 karakter)
+        type: text
+        required: true
+      - name: seoTitle
+        label: SEO başlığı (boşsa başlık kullanılır)
+        type: string
+      - name: focusKeyword
+        label: Anahtar kelime odağı
+        type: string
+      - name: image
+        label: Kapak görseli (boşsa otomatik kapak üretilir)
+        type: image
+      - name: imageAlt
+        label: Görsel ALT metni
+        type: string
+      - name: ogImage
+        label: Sosyal medya paylaşım görseli (1200×630, boşsa otomatik üretilir)
+        type: image
+      - name: draft
+        label: Taslak (yayınlanmaz)
+        type: boolean
+        default: false
+      - name: body
+        label: İçerik
+        type: rich-text
+  - name: projects
+    label: Projeler
+    type: collection
+    path: content/projects
+    filename: '{fields.slug}.md'
+    view:
+      fields:
+        - slug
+        - status
+        - order
+      primary: slug
+      sort:
+        - order
+    fields:
+      - name: slug
+        label: URL slug (örn. yeni-proje)
+        type: string
+        required: true
+      - name: order
+        label: Sıra (küçük sayı önce gösterilir)
+        type: number
+        default: 10
+      - name: featured
+        label: Ana sayfada öne çıkar
+        type: boolean
+        default: false
+      - name: status
+        label: Durum
+        type: select
+        required: true
+        options:
+          values:
+            - value: active
+              label: Aktif
+            - value: development
+              label: Geliştirme aşamasında
+            - value: completed
+              label: Tamamlandı
+            - value: archived
+              label: Arşiv
+      - name: url
+        label: Proje bağlantısı (varsa)
+        type: string
+      - name: image
+        label: Proje görseli (boşsa otomatik kapak üretilir)
+        type: image
+      - name: ogImage
+        label: Sosyal medya paylaşım görseli (1200×630, boşsa otomatik üretilir)
+        type: image
+      - name: technologies
+        label: Kullanılan teknolojiler
+        type: string
+        list: true
+      - name: draft
+        label: Taslak (yayınlanmaz)
+        type: boolean
+        default: false
+      - name: tr
+        label: Türkçe içerik
+        type: object
+        fields:
+          - name: title
+            label: Proje adı
+            type: string
+            required: true
+          - name: summary
+            label: Kısa açıklama
+            type: text
+            required: true
+          - name: purpose
+            label: Projenin amacı
+            type: text
+          - name: seoTitle
+            label: SEO başlığı
+            type: string
+          - name: seoDescription
+            label: Meta açıklaması (70–160 karakter)
+            type: text
+          - name: focusKeyword
+            label: Anahtar kelime odağı
+            type: string
+          - name: imageAlt
+            label: Görsel ALT metni
+            type: string
+          - name: body
+            label: Detay sayfası metni (Markdown)
+            type: text
+      - name: en
+        label: English content
+        type: object
+        fields:
+          - name: title
+            label: Proje adı
+            type: string
+            required: true
+          - name: summary
+            label: Kısa açıklama
+            type: text
+            required: true
+          - name: purpose
+            label: Projenin amacı
+            type: text
+          - name: seoTitle
+            label: SEO başlığı
+            type: string
+          - name: seoDescription
+            label: Meta açıklaması (70–160 karakter)
+            type: text
+          - name: focusKeyword
+            label: Anahtar kelime odağı
+            type: string
+          - name: imageAlt
+            label: Görsel ALT metni
+            type: string
+          - name: body
+            label: Detay sayfası metni (Markdown)
+            type: text
+  - name: areas
+    label: Çalışma Alanları
+    type: file
+    path: content/areas.yml
+    format: yaml
+    fields:
+      - name: areas
+        label: Alanlar
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: İkon
+            type: select
+            options:
+              values:
+                - web
+                - ai
+                - growth
+                - camera
+                - search
+                - cube
+          - name: tr
+            label: Türkçe
+            type: object
+            fields:
+              - name: title
+                label: Başlık
+                type: string
+                required: true
+              - name: intro
+                label: Kısa giriş
+                type: text
+              - name: items
+                label: Maddeler
+                type: string
+                list: true
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: title
+                label: Başlık
+                type: string
+                required: true
+              - name: intro
+                label: Kısa giriş
+                type: text
+              - name: items
+                label: Maddeler
+                type: string
+                list: true
+  - name: site
+    label: Site Ayarları
+    type: file
+    path: content/site.yml
+    format: yaml
+    fields:
+      - name: name
+        label: İsim
+        type: string
+      - name: url
+        label: Site adresi
+        type: string
+      - name: email
+        label: E-posta
+        type: string
+      - name: photo
+        label: Profil fotoğrafı
+        type: image
+      - name: photoAlt
+        label: Profil fotoğrafı ALT metni
+        type: object
+        fields:
+          - name: tr
+            label: Türkçe
+            type: string
+          - name: en
+            label: English
+            type: string
+      - name: socials
+        label: Sosyal bağlantılar
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Ad
+            type: string
+          - name: icon
+            label: İkon
+            type: select
+            options:
+              values:
+                - instagram
+                - pexels
+                - globe
+                - mail
+          - name: url
+            label: Bağlantı
+            type: string
+      - name: ga4Id
+        label: Google Analytics 4 ölçüm kimliği (G-XXXX)
+        type: string
+      - name: googleVerification
+        label: Google Search Console doğrulama kodu
+        type: string

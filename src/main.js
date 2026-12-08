@@ -1,0 +1,52 @@
+// melihcan.net — küçük etkileşimler (menü, yazı filtresi, iletişim formu)
+(() => {
+  // Mobil menü
+  const header = document.querySelector('.site-header');
+  const btn = document.querySelector('.menu-btn');
+  if (header && btn) {
+    btn.addEventListener('click', () => {
+      const open = header.toggleAttribute('data-open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && header.hasAttribute('data-open')) {
+        header.removeAttribute('data-open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.focus();
+      }
+    });
+  }
+
+  // Yazılar: kategori filtresi
+  const filters = document.querySelector('.filters');
+  if (filters) {
+    filters.hidden = false;
+    const cards = document.querySelectorAll('.post-list .post-card');
+    filters.addEventListener('click', (e) => {
+      const chip = e.target.closest('.chip');
+      if (!chip) return;
+      const f = chip.dataset.filter;
+      filters.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+      cards.forEach((c) => (c.hidden = f !== 'all' && c.dataset.cat !== f));
+    });
+  }
+
+  // İletişim formu: e-posta uygulamasında hazır taslak açar
+  const form = document.getElementById('contact-form');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let ok = true;
+      form.querySelectorAll('[required]').forEach((el) => {
+        const bad = !el.value.trim() || (el.type === 'email' && !/^\S+@\S+\.\S+$/.test(el.value));
+        el.setAttribute('aria-invalid', String(bad));
+        if (bad && ok) { el.focus(); ok = false; }
+      });
+      if (!ok) return;
+      const d = new FormData(form);
+      const subject = `${d.get('topic')} — ${d.get('name')}`;
+      const body = `${d.get('message')}\n\n—\n${d.get('name')}\n${d.get('email')}`;
+      window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  }
+})();

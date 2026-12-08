@@ -1,0 +1,107 @@
+# Çalışma alanları. Yeni alan eklemek için listeye yeni bir öğe ekleyin.
+# icon seçenekleri: web, ai, growth, camera, search, cube
+areas:
+  - icon: web
+    tr:
+      title: Dijital Proje ve Platform Geliştirme
+      intro: Bir fikri, insanların gerçekten kullanabileceği bir web ürününe dönüştürmek.
+      items:
+        - Web siteleri ve internet platformları
+        - Dijital ürün fikirleri
+        - Proje konsepti ve planlama
+        - Kullanıcı odaklı dijital çözümler
+    en:
+      title: Digital Projects & Platforms
+      intro: Turning an idea into a web product people can actually use.
+      items:
+        - Websites and online platforms
+        - Digital product ideas
+        - Project concept and planning
+        - User-centred digital solutions
+  - icon: ai
+    tr:
+      title: Yapay Zekâ ve Otomasyon
+      intro: Tekrarlayan işleri azaltan, üretkenliği artıran araçları keşfetmek ve uygulamak.
+      items:
+        - Yapay zekâ araçlarının iş süreçlerine entegrasyonu
+        - Otomasyon fikirleri ve sistemleri
+        - Dijital üretkenliği artıran çözümler
+        - Yapay zekâ destekli proje geliştirme
+    en:
+      title: AI & Automation
+      intro: Exploring and applying tools that cut repetitive work and raise productivity.
+      items:
+        - Integrating AI tools into workflows
+        - Automation ideas and systems
+        - Solutions that boost digital productivity
+        - AI-assisted project development
+  - icon: growth
+    tr:
+      title: Dijital Girişimcilik ve İş Geliştirme
+      intro: Yeni fırsatları araştırmak, iş modellerini sınamak ve mevcut projeleri büyütmek.
+      items:
+        - Yeni internet girişimleri
+        - Dijital iş modelleri
+        - Mevcut projelerin geliştirilmesi
+        - Global pazara yönelik platform fikirleri
+        - Yeni fırsatların araştırılması
+    en:
+      title: Digital Entrepreneurship & Business Development
+      intro: Researching opportunities, testing business models and growing existing projects.
+      items:
+        - New internet ventures
+        - Digital business models
+        - Improving existing projects
+        - Platform ideas for global markets
+        - Researching new opportunities
+  - icon: camera
+    tr:
+      title: Görsel Medya ve İçerik Üretimi
+      intro: Radyo, televizyon ve sinema eğitimimden gelen kamera arkası bakışıyla görsel anlatım.
+      items:
+        - Fotoğrafçılık
+        - Video prodüksiyonu
+        - Görsel iletişim
+        - Dijital içerik geliştirme
+        - Yaratıcı medya projeleri
+    en:
+      title: Visual Media & Content
+      intro: Visual storytelling shaped by my behind-the-camera background in radio, TV and film.
+      items:
+        - Photography
+        - Video production
+        - Visual communication
+        - Digital content development
+        - Creative media projects
+  - icon: search
+    tr:
+      title: Dijital Pazarlama ve SEO
+      intro: Bir web sitesinin doğru kişilere ulaşması için içerik ve teknik tarafı birlikte düşünmek.
+      items:
+        - Arama motoru optimizasyonu
+        - Web sitesi görünürlüğü
+        - İçerik stratejileri
+        - Dijital pazarlama araştırmaları
+    en:
+      title: Digital Marketing & SEO
+      intro: Thinking about content and technical foundations together so a site reaches the right people.
+      items:
+        - Search engine optimisation
+        - Website visibility
+        - Content strategy
+        - Digital marketing research
+  - icon: cube
+    tr:
+      title: 3D Baskı ve Dijital Üretim
+      intro: Dijital tasarımı fiziksel nesnelere dönüştürmek; Deker3D girişimiyle edindiğim deneyim.
+      items:
+        - 3D baskı teknolojileri
+        - Dijital tasarım
+        - Fiziksel ürün geliştirme
+    en:
+      title: 3D Printing & Digital Fabrication
+      intro: Turning digital designs into physical objects — experience gained through my Deker3D venture.
+      items:
+        - 3D printing technologies
+        - Digital design
+        - Physical product development

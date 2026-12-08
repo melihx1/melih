@@ -1,0 +1,22 @@
+# Site geneli ayarlar. Yönetim panelinden (Pages CMS) "Site Ayarları" altından düzenlenebilir.
+name: Melihcan
+url: https://melihcan.net
+email: info@melihcan.net
+photo: /media/melihcan.jpg
+photoAlt:
+  tr: Pembe gözlüklü Melihcan'ın, altıgen ışıkların altında çekilmiş portresi
+  en: Portrait of Melihcan wearing pink glasses under hexagonal ceiling lights
+socials:
+  - name: Instagram
+    icon: instagram
+    url: https://www.instagram.com/melihccn/
+  - name: Pexels
+    icon: pexels
+    url: https://www.pexels.com/tr-tr/@papaz/
+  - name: Tatil Hesap
+    icon: globe
+    url: https://tatilhesap.com
+# Google Analytics 4 ölçüm kimliği (örn. G-XXXXXXXXXX). Boş bırakılırsa analiz kodu eklenmez.
+ga4Id: ""
+# Google Search Console HTML etiketi doğrulama kodu (yalnızca content="..." içindeki değer).
+googleVerification: ""

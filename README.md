@@ -1,0 +1,50 @@
+# melihcan.net
+
+Melihcan'ın kişisel dijital merkezi: projeler, yazılar ve iş birlikleri. Türkçe (`/tr/`) ve İngilizce (`/en/`).
+
+Site **statik** olarak üretilir. İçerik `content/` klasöründe Markdown/YAML dosyalarında durur. GitHub Actions her push'ta siteyi derler, kontrol eder ve FTP ile sunucuya yükler. Sunucuda veritabanı ya da PHP gerekmez.
+
+## İçerik nasıl eklenir?
+
+### 1. Yönetim paneli (önerilen)
+
+1. https://app.pagescms.org adresine git ve GitHub hesabınla giriş yap.
+2. `melihx1/melih` reposunu seç.
+3. Soldaki menüden **Yazılar ve Fikirler**, **Projeler**, **Çalışma Alanları** veya **Site Ayarları** bölümünü aç.
+4. Kaydettiğin anda değişiklik GitHub'a commit olarak gider. Site 1–2 dakika içinde otomatik olarak yeniden yayınlanır.
+
+Her yazı ve proje için SEO başlığı, meta açıklaması, URL slug'ı, anahtar kelime odağı, görsel ALT metni ve sosyal medya paylaşım görseli ayrı ayrı girilebilir. Görsel yüklemezsen sitenin tasarımına uygun bir kapak ve paylaşım görseli otomatik olarak üretilir.
+
+### 2. Dosya ile
+
+- **Yeni yazı:** `content/posts/` içine `slug.md` dosyası ekle. Mevcut bir yazıyı örnek olarak kopyalayabilirsin.
+- **Yeni proje:** `content/projects/` içine `slug.md` dosyası ekle. Proje içeriği `tr:` ve `en:` altında iki dilde yazılır.
+- **Görseller:** `content/media/` klasörüne koy ve `/media/dosya.jpg` şeklinde kullan. WebP sürümleri otomatik olarak üretilir.
+- **Çalışma alanları:** `content/areas.yml` dosyasında.
+- **Site ayarları:** `content/site.yml` dosyasında (e-posta, sosyal bağlantılar, Google Analytics, Search Console).
+- **Sabit sayfa metinleri:** Hakkımda, iletişim gibi sayfaların metinleri `src/i18n.mjs` dosyasında.
+
+## Proje durumları
+
+`active` (Aktif), `development` (Geliştirme aşamasında), `completed` (Tamamlandı), `archived` (Arşiv)
+
+## Yazı çevirileri
+
+Bir yazının İngilizce sürümünü eklemek için `lang: en` olan yeni bir dosya oluştur ve iki dosyaya da aynı `translationKey` değerini yaz. Siteler arasındaki `hreflang` bağlantıları otomatik olarak kurulur. Çevirisi olmayan Türkçe yazılar, İngilizce yazılar sayfasında “TR” etiketiyle listelenir.
+
+## Google
+
+- **Search Console:** `content/site.yml` içindeki `googleVerification` alanına HTML etiketi doğrulama kodunu yaz. Ardından `https://melihcan.net/sitemap.xml` adresini site haritası olarak gönder.
+- **Analytics 4:** `ga4Id` alanına `G-XXXXXXX` kimliğini yaz. Boş bırakılırsa analiz kodu siteye eklenmez.
+
+## Yerelde çalıştırma
+
+```bash
+npm ci
+npm run build   # dist/ klasörünü üretir
+npm run check   # kırık bağlantı, meta, canonical, hreflang ve JSON-LD kontrolü
+```
+
+## Yayın
+
+`.github/workflows/deploy.yml` dosyası derleme ve FTP yüklemesini yapar. Gerekli GitHub secret'ları: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`. İsteğe bağlı olarak `FTP_DIR` (varsayılan değer: FTP hesabının kök klasörü).
