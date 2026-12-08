@@ -2,7 +2,7 @@ name: FTP ile melihcan.net'e yükle
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/focused-carson-ypi7dt]
     paths: ["site/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
 
@@ -19,4 +19,4 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./site/
-          server-dir: ${{ secrets.FTP_DIR || './public_html/' }}
+          server-dir: ${{ secrets.FTP_DIR || './' }}
