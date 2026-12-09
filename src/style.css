@@ -292,3 +292,11 @@ h3, .h3 { font-size: 1.2rem; }
 .faq p { margin-top: 10px; color: var(--muted); }
 
 .area-link { margin-top: 16px; }
+
+/* SSS */
+.faq-page { display: grid; gap: 48px; }
+.faq-group h2 { font-size: 1.4rem; }
+.faq-group .faq { max-width: 860px; }
+.faq p a { color: var(--accent); }
+.faq-more { max-width: 860px; margin-bottom: 0; }
+.faq-more p { margin-top: 6px; }

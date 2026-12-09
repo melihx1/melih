@@ -88,6 +88,8 @@ const services = (readYaml('services.yml').services || [])
   .filter((x) => x && !x.draft)
   .map((x) => ({ ...x, slug: slugify(x.slug || x.tr?.title), group: x.group === 'digital' ? 'digital' : 'smb', coverStyle: PALETTES[x.coverStyle] ? x.coverStyle : 'hex' }));
 const SERVICE_GROUPS = ['smb', 'digital'];
+const FAQ_GROUPS = ['general', 'qr', 'shoot', 'digital'];
+const faqs = (readYaml('faq.yml').faq || []).filter((x) => x && x.tr?.q);
 
 // ---------------------------------------------------------------- URL'ler
 const U = {
@@ -101,6 +103,7 @@ const U = {
   contact: (l) => `/${l}/contact/`,
   services: (l) => `/${l}/services/`,
   service: (l, s) => `/${l}/services/${s}/`,
+  faq: (l) => `/${l}/faq/`,
 };
 // Bir dilde listelenecek yazılar: o dildekiler + çevirisi olmayan diğer dildekiler
 const postsFor = (lang) => posts.filter((x) => x.lang === lang || !translationOf(x, lang));
@@ -247,7 +250,7 @@ function layout({ lang, path: p, alternates, title, description, og, ogType = 'w
         .join('\n') + (alternates.tr ? `\n<link rel="alternate" hreflang="x-default" href="${abs(alternates.tr)}">` : '')
     : '';
   if (!noindex) sitemap.push({ loc: p, alternates, lastmod: BUILD_DATE });
-  const navItems = ['home', 'about', 'areas', 'services', 'projects', 'writing', 'contact'];
+  const navItems = ['home', 'about', 'areas', 'services', 'projects', 'writing', 'faq', 'contact'];
   const nav = navItems
     .map((k) => `<a href="${U[k](lang)}"${active === k ? ' aria-current="page"' : ''}>${L.nav[k]}</a>`)
     .join('');
@@ -709,7 +712,8 @@ ${SERVICE_GROUPS.map((g, i) => {
 <section class="container section"><h2>${S.processTitle}</h2><div class="mt">${processHtml(lang)}</div></section>
 <section class="container section">
   <h2>${S.faqTitle}</h2>
-  <div class="faq">${S.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
+  <div class="faq">${faqs.filter((f) => f.group !== 'digital').slice(0, 4).map((f) => faqItem(f, lang)).join('')}</div>
+  <p class="mt"><a class="link-arrow" href="${U.faq(lang)}">${L.faq.servicesLink} ${icon('arrow', 16)}</a></p>
 </section>
 ${serviceCta(lang)}`;
   return layout({
@@ -720,7 +724,6 @@ ${serviceCta(lang)}`;
       pageLd('CollectionPage', lang, p, S.title, S.description, {
         mainEntity: { '@type': 'ItemList', itemListElement: services.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(U.service(lang, x.slug)), name: (x[lang] || x.tr).title })) },
       }),
-      { '@type': 'FAQPage', mainEntity: S.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
     body,
   });
@@ -778,6 +781,48 @@ ${serviceCta(lang, x.slug)}`;
         audience: { '@type': 'BusinessAudience', name: (c.audience || []).join(', ') },
       },
     ],
+    body,
+  });
+}
+
+const plain = (md) => String(md).replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+function faqItem(f, lang) {
+  const c = f[lang] || f.tr;
+  return `<details><summary>${esc(c.q)}</summary><p>${marked.parseInline(String(c.a))}</p></details>`;
+}
+
+function pageFaq(lang) {
+  const L = t[lang];
+  const F = L.faq;
+  const p = U.faq(lang);
+  const groups = FAQ_GROUPS.concat([...new Set(faqs.map((f) => f.group))].filter((g) => !FAQ_GROUPS.includes(g)));
+  const body = `
+<section class="container page-head"><h1>${F.h1}</h1><p class="lead">${F.lead}</p></section>
+<section class="container faq-page">
+${groups
+  .map((g) => {
+    const list = faqs.filter((f) => (f.group || 'general') === g);
+    return list.length ? `<div class="faq-group" id="${g}"><h2>${esc(F.groups[g] || g)}</h2><div class="faq">${list.map((f) => faqItem(f, lang)).join('')}</div></div>` : '';
+  })
+  .join('\n')}
+  <aside class="email-card faq-more">
+    <h2 class="h3">${F.moreTitle}</h2>
+    <p class="muted">${F.moreText}</p>
+    <a class="email-big" href="mailto:${site.email}">${icon('mail', 26)} ${site.email}</a>
+  </aside>
+</section>
+${serviceCta(lang)}`;
+  return layout({
+    lang, path: p, alternates: { tr: U.faq('tr'), en: U.faq('en') }, active: 'faq',
+    title: F.title, description: F.description, og: `/og/faq-${lang}.jpg`,
+    crumbs: [{ name: L.breadcrumbHome, url: U.home(lang) }, { name: F.h1, url: p }],
+    ld: [{
+      ...pageLd('FAQPage', lang, p, F.title, F.description),
+      mainEntity: faqs.map((f) => {
+        const c = f[lang] || f.tr;
+        return { '@type': 'Question', name: c.q, acceptedAnswer: { '@type': 'Answer', text: plain(c.a) } };
+      }),
+    }],
     body,
   });
 }
@@ -882,6 +927,7 @@ async function build() {
     await writeOg(`about-${l}`, L.about.lead, L.nav.about, { photo: true, lang: l });
     await writeOg(`areas-${l}`, L.areas.h1, site.name, { lang: l, style: 'blueprint' });
     await writeOg(`services-${l}`, L.services.h1, site.name, { lang: l, style: 'film' });
+    await writeOg(`faq-${l}`, L.faq.h1, site.name, { lang: l, style: 'orbits' });
     for (const x of services) await writeOg(`service-${x.slug}-${l}`, (x[l] || x.tr).title, L.nav.services, { lang: l, style: x.coverStyle });
     await writeOg(`projects-${l}`, L.projects.h1, site.name, { lang: l, style: 'circuit' });
     await writeOg(`writing-${l}`, L.writing.h1, site.name, { lang: l, style: 'orbits' });
@@ -899,6 +945,7 @@ async function build() {
     for (const x of projects) write(`${l}/projects/${x.slug}/index.html`, pageProject(x, l));
     write(`${l}/services/index.html`, pageServices(l));
     for (const x of services) write(`${l}/services/${x.slug}/index.html`, pageService(x, l));
+    write(`${l}/faq/index.html`, pageFaq(l));
     write(`${l}/writing/index.html`, pageWriting(l));
     write(`${l}/contact/index.html`, pageContact(l));
     write(`${l}/feed.xml`, rss(l));

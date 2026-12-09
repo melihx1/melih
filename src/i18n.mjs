@@ -358,13 +358,6 @@ t.tr.services = {
     { k: '04', title: 'Teslim', text: 'Düzenlenmiş içerikleri ve hazır sistemleri kullanıma uygun biçimde teslim ediyorum.' },
   ],
   faqTitle: 'Sık sorulan sorular',
-  faq: [
-    ['Fiyatlar nasıl belirleniyor?', 'Her işletmenin ihtiyacı farklı olduğu için sabit bir fiyat listesi yok. Kısa bir görüşmenin ardından işin kapsamına göre net bir teklif hazırlıyorum.'],
-    ['Birden fazla hizmeti birlikte alabilir miyim?', 'Evet. Örneğin mekan tanıtım çekimi, QR menü fotoğrafları ve drone görüntüleri aynı çekim gününde planlanabilir.'],
-    ['Drone çekimi her yerde yapılabilir mi?', 'Hayır. Drone uçuşları yasal düzenlemelere ve uçuş bölgesi kısıtlamalarına tabidir. Çekim öncesinde konumun uygunluğu ve gerekli izinler birlikte kontrol edilir.'],
-    ['QR menüdeki fiyatları sonradan değiştirebilir miyim?', 'Evet. Menü, fiyat ve ürün değişikliklerinin kolayca yansıtılabileceği şekilde hazırlanır.'],
-    ['Sadece küçük işletmelerle mi çalışıyorsunuz?', 'Hayır. Girişimciler, markalar ve dijital ürün geliştirmek isteyen ekiplerle de; platform geliştirme, yapay zekâ ve otomasyon, SEO ve 3D baskı gibi konularda çalışıyorum.'],
-  ],
   cta: 'Teklif iste',
   ctaTitle: 'İşletmeniz için konuşalım',
   ctaText: 'Hangi hizmete ihtiyacınız olduğundan emin değilseniz sorun değil. İşletmenizi anlatın, birlikte en uygun çözümü belirleyelim.',
@@ -398,13 +391,6 @@ t.en.services = {
     { k: '04', title: 'Delivery', text: 'You receive edited content and ready-to-use systems.' },
   ],
   faqTitle: 'Frequently asked questions',
-  faq: [
-    ['How is pricing decided?', 'Every business has different needs, so there is no fixed price list. After a short conversation I prepare a clear quote based on the scope of work.'],
-    ['Can I combine several services?', 'Yes. For example, a venue promo shoot, QR menu photos and drone footage can all be planned for the same shoot day.'],
-    ['Can drone filming be done anywhere?', 'No. Drone flights are subject to legal regulations and airspace restrictions. Location suitability and any required permissions are checked together before the shoot.'],
-    ['Can I change prices on my QR menu later?', 'Yes. The menu is set up so that price and item changes can be reflected easily.'],
-    ['Do you only work with small businesses?', 'No. I also work with founders, brands and teams building digital products — on platform development, AI and automation, SEO and 3D printing.'],
-  ],
   cta: 'Request a quote',
   ctaTitle: 'Let’s talk about your business',
   ctaText: 'Not sure which service you need? That’s fine. Tell me about your business and we’ll find the right solution together.',
@@ -412,3 +398,32 @@ t.en.services = {
   other: 'Other services',
   back: 'All services',
 };
+
+// ---------------------------------------------------------------- Sık sorulan sorular
+t.tr.nav.faq = 'SSS';
+t.en.nav.faq = 'FAQ';
+
+t.tr.faq = {
+  title: 'Sık Sorulan Sorular — QR Menü, Çekim, Drone, SEO ve Fiyatlandırma',
+  description:
+    'Melihcan’ın hizmetleri hakkında sık sorulan sorular: fiyatlandırma, süreç, QR menü, drone ve fotoğraf çekimi, SEO ve iş birliği.',
+  h1: 'Sık Sorulan Sorular',
+  lead: 'Hizmetler, süreç ve iş birliği hakkında en çok merak edilenler.',
+  groups: { general: 'Genel', qr: 'QR Menü', shoot: 'Fotoğraf, video ve drone çekimi', digital: 'Dijital projeler ve SEO' },
+  moreTitle: 'Sorunuzun cevabı burada yok mu?',
+  moreText: 'Bana doğrudan yazın; genellikle kısa bir mesaj, en hızlı cevabı getirir.',
+  servicesLink: 'Sık sorulan soruların tamamı',
+};
+
+t.en.faq = {
+  title: 'Frequently Asked Questions — QR Menus, Shoots, Drone, SEO and Pricing',
+  description:
+    'Frequently asked questions about Melihcan’s services: pricing, process, QR menus, drone and photo shoots, SEO and collaboration.',
+  h1: 'Frequently Asked Questions',
+  lead: 'What people most often ask about services, process and working together.',
+  groups: { general: 'General', qr: 'QR menus', shoot: 'Photo, video and drone shoots', digital: 'Digital projects and SEO' },
+  moreTitle: 'Didn’t find your answer?',
+  moreText: 'Write to me directly — a short message is usually the quickest way to an answer.',
+  servicesLink: 'See all frequently asked questions',
+};
+

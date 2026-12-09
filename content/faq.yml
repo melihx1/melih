@@ -1,0 +1,82 @@
+# Sık sorulan sorular. Yönetim panelinden "SSS" altından düzenlenebilir.
+# group: general (Genel), qr (QR Menü), shoot (Çekim), digital (Dijital Projeler)
+faq:
+  - group: general
+    tr:
+      q: Hangi hizmetleri sunuyorsunuz?
+      a: İki ana grupta çalışıyorum. Küçük işletmeler için QR menü, mekan tanıtımı, drone çekimi, profesyonel fotoğraf ve video çekimi ile işletme web sitesi hazırlıyorum. Dijital projeler tarafında ise platform geliştirme, yapay zekâ ve otomasyon, dijital girişimcilik, içerik üretimi, SEO ve 3D baskı konularında destek veriyorum. Tüm hizmetlerin ayrıntılarını [Hizmetler](/tr/services/) sayfasında bulabilirsiniz.
+    en:
+      q: What services do you offer?
+      a: I work in two main areas. For small businesses I create QR menus, venue promos, drone footage, professional photo and video, and business websites. On the digital side I help with platform development, AI and automation, digital entrepreneurship, content production, SEO and 3D printing. You can find the details on the [Services](/en/services/) page.
+
+  - group: general
+    tr:
+      q: Fiyatlar nasıl belirleniyor?
+      a: Her işletmenin ve projenin ihtiyacı farklı olduğu için sabit bir fiyat listesi yok. Kısa bir görüşmede ne istediğinizi konuşuyoruz, ardından işin kapsamına göre net bir teklif hazırlıyorum. Teklifte neyin dahil olduğu açıkça yazar, sonradan sürpriz maliyet çıkmaz.
+    en:
+      q: How is pricing decided?
+      a: Every business and project has different needs, so there is no fixed price list. We have a short conversation about what you need, and then I prepare a clear quote based on the scope. The quote spells out exactly what is included, so there are no surprise costs later.
+
+  - group: general
+    tr:
+      q: Bir projeye nasıl başlıyoruz?
+      a: "[İletişim](/tr/contact/) sayfasındaki formu doldurmanız ya da info@melihcan.net adresine yazmanız yeterli. Süreç dört adımda ilerliyor: tanışma görüşmesi, kapsam ve teklifin netleşmesi, üretim (çekim, tasarım ya da kurulum) ve teslim."
+    en:
+      q: How do we get started?
+      a: "Just fill in the form on the [Contact](/en/contact/) page or email info@melihcan.net. The process has four steps: an intro conversation, agreeing on scope and quote, production (shoot, design or setup) and delivery."
+
+  - group: general
+    tr:
+      q: Birden fazla hizmeti birlikte alabilir miyim?
+      a: Evet, hatta çoğu zaman bu daha verimli olur. Örneğin mekan tanıtım çekimi, QR menü için yemek fotoğrafları ve drone görüntüleri aynı çekim gününde planlanabilir. Web sitesi ve Google İşletme Profili düzenlemesi de bu içeriklerle birlikte hazırlanabilir.
+    en:
+      q: Can I combine several services?
+      a: Yes, and it is often more efficient. For example, a venue promo shoot, food photos for your QR menu and drone footage can all be planned for the same day. Your website and Google Business Profile can then be prepared using the same content.
+
+  - group: general
+    tr:
+      q: Sadece küçük işletmelerle mi çalışıyorsunuz?
+      a: Hayır. Esnaf ve küçük işletmelerin yanı sıra girişimciler, markalar ve dijital ürün geliştirmek isteyen ekiplerle de çalışıyorum. Kendi fikrinizi getirebilir, birlikte değerlendirip uygulanabilir bir projeye dönüştürebiliriz.
+    en:
+      q: Do you only work with small businesses?
+      a: No. Alongside local and small businesses, I work with founders, brands and teams building digital products. You can bring your own idea, and we can evaluate it together and turn it into a workable project.
+
+  - group: qr
+    tr:
+      q: QR menüyü kullanmak için müşterilerin uygulama indirmesi gerekir mi?
+      a: Hayır. Günümüz akıllı telefonlarının çoğu QR kodu doğrudan kamera uygulamasıyla okuyabiliyor. Müşteriniz kodu okuttuğunda menü, telefonun tarayıcısında bir web sayfası olarak açılır. Herhangi bir uygulama indirmesine ya da üye olmasına gerek kalmaz.
+    en:
+      q: Do customers need to download an app to use the QR menu?
+      a: No. Most modern smartphones can read QR codes directly with the camera app. When guests scan the code, the menu opens as a web page in their phone's browser. They don't need to download an app or sign up.
+
+  - group: qr
+    tr:
+      q: QR menüdeki fiyatları ve ürünleri sonradan değiştirebilir miyim?
+      a: Evet. Menü, fiyat ve ürün değişikliklerinin kolayca yansıtılabileceği şekilde hazırlanır. Masalardaki QR kod aynı kaldığı için menü güncellendiğinde yeniden baskı yaptırmanız gerekmez.
+    en:
+      q: Can I change prices and items on my QR menu later?
+      a: Yes. The menu is set up so that price and item changes can be reflected easily. Because the QR code on your tables stays the same, you don't need to reprint anything when the menu changes.
+
+  - group: shoot
+    tr:
+      q: Drone çekimi her yerde yapılabilir mi?
+      a: Hayır. Drone uçuşları yasal düzenlemelere ve uçuş bölgesi kısıtlamalarına tabidir. Havalimanı çevresi, askerî alanlar ve bazı kamusal bölgeler gibi yerlerde uçuş yasak olabilir ya da özel izin gerektirebilir. Bu nedenle çekimden önce konumun uygunluğunu ve gerekli izinleri birlikte kontrol ediyoruz. Hava koşulları da çekim gününü etkileyebilir.
+    en:
+      q: Can drone filming be done anywhere?
+      a: No. Drone flights are subject to legal regulations and airspace restrictions. Flying may be prohibited or require special permission near airports, military zones and some public areas. That is why we check the location and any required permissions together before the shoot. Weather can also affect the shoot date.
+
+  - group: shoot
+    tr:
+      q: Fotoğraf ve video çekimine nasıl hazırlanmalıyım?
+      a: Planlama görüşmesinde çekilecek alanların, ürünlerin ve kişilerin listesini birlikte çıkarıyoruz. Çekim günü mekânın temiz ve düzenli olması, öne çıkarmak istediğiniz ürünlerin hazır bulunması ve mümkünse gün ışığının iyi olduğu saatlerin seçilmesi sonucu doğrudan iyileştirir. Gerisini çekim planına göre birlikte yürütüyoruz.
+    en:
+      q: How should I prepare for a photo or video shoot?
+      a: In the planning call we list the areas, products and people to be filmed. On the day, a clean and tidy venue, the products you want to highlight ready to go, and if possible a time slot with good daylight all directly improve the result. We handle the rest together according to the shoot plan.
+
+  - group: digital
+    tr:
+      q: SEO çalışması ne kadar sürede sonuç verir?
+      a: SEO kısa vadeli bir kampanya değil, zamanla etkisini gösteren bir çalışmadır. Teknik düzeltmelerin etkisi arama motorlarının sayfaları yeniden taramasına bağlı olarak birkaç hafta içinde görülmeye başlayabilir; içerik ve görünürlük çalışmaları ise genellikle aylar içinde olgunlaşır. Hiçbir SEO çalışması belirli bir sıralamayı garanti etmez, ama sağlam bir teknik temel ve faydalı içerik bulunabilirliği kalıcı olarak artırır.
+    en:
+      q: How long does SEO take to show results?
+      a: SEO is not a short-term campaign but work that pays off over time. Technical fixes can start showing results within a few weeks as search engines recrawl your pages, while content and visibility work usually matures over months. No SEO work can guarantee a specific ranking, but a solid technical foundation and helpful content make you lastingly easier to find.

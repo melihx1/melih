@@ -406,6 +406,55 @@ content:
               - name: imageAlt
                 label: Görsel ALT metni
                 type: string
+  - name: faq
+    label: Sık Sorulan Sorular
+    type: file
+    path: content/faq.yml
+    format: yaml
+    fields:
+      - name: faq
+        label: Sorular
+        type: object
+        list: true
+        fields:
+          - name: group
+            label: Grup
+            type: select
+            default: general
+            options:
+              values:
+                - value: general
+                  label: Genel
+                - value: qr
+                  label: QR Menü
+                - value: shoot
+                  label: Fotoğraf, video ve drone çekimi
+                - value: digital
+                  label: Dijital projeler ve SEO
+          - name: tr
+            label: Türkçe
+            type: object
+            fields:
+              - name: q
+                label: Soru
+                type: string
+                required: true
+              - name: a
+                label: Cevap (bağlantı için [metin](/tr/sayfa/) yazabilirsiniz)
+                type: text
+                required: true
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: q
+                label: Soru
+                type: string
+                required: true
+              - name: a
+                label: Cevap (bağlantı için [metin](/tr/sayfa/) yazabilirsiniz)
+                type: text
+                required: true
   - name: areas
     label: Çalışma Alanları
     type: file
