@@ -112,6 +112,7 @@ export const t = {
       langNote: '',
       onlyTr: '',
       author: 'Yazar',
+      toc: 'İçindekiler',
       authorBio: 'Teknoloji, dijital girişimcilik ve yaratıcı üretim alanlarında fikirler geliştiriyor ve dijital projeler tasarlıyorum.',
     },
     categories: {
@@ -274,6 +275,7 @@ export const t = {
       langNote: 'Most of my writing is currently published in Turkish. Articles marked “TR” open in Turkish.',
       onlyTr: 'TR',
       author: 'Author',
+      toc: 'Contents',
       authorBio: 'I develop ideas and design digital projects across technology, digital entrepreneurship and creative production.',
     },
     categories: {

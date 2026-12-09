@@ -646,6 +646,21 @@ function pageWriting(lang) {
   });
 }
 
+// Adds anchor ids to h2/h3 and returns a table of contents (for "jump to" links in search results).
+function withAnchors(html) {
+  const used = new Set();
+  const toc = [];
+  const out = html.replace(/<h([23])>([\s\S]*?)<\/h\1>/g, (m, d, inner) => {
+    const text = inner.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+    let id = slugify(text) || 'bolum';
+    for (let n = 2; used.has(id); n++) id = `${slugify(text)}-${n}`;
+    used.add(id);
+    if (d === '2') toc.push({ id, text });
+    return `<h${d} id="${id}">${inner}</h${d}>`;
+  });
+  return { html: out, toc };
+}
+
 function pagePost(x) {
   const lang = x.lang;
   const L = t[lang];
@@ -660,6 +675,11 @@ function pagePost(x) {
     .slice(0, 3);
   const title = x.seoTitle || x.title;
   const ogImg = x.ogImage || `/og/post-${x.slug}.jpg`;
+  const content = withAnchors(marked.parse(x.body));
+  const tocItems = content.toc.filter((h) => !/^(kaynaklar|sources)$/i.test(h.text.trim()));
+  const tocHtml = tocItems.length >= 3
+    ? `<nav class="toc" aria-label="${esc(W.toc)}"><p class="toc-title">${esc(W.toc)}</p><ol>${tocItems.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></nav>`
+    : '';
   const body = `
 <article class="post">
   <header class="container post-head">
@@ -668,7 +688,7 @@ function pagePost(x) {
     <p class="lead">${esc(x.description)}</p>
   </header>
   <figure class="container post-cover">${postImage(x, { sizes: '(min-width: 1100px) 1040px, 100vw', eager: true })}</figure>
-  <div class="container"><div class="prose post-body">${marked.parse(x.body)}</div>
+  <div class="container"><div class="prose post-body">${tocHtml ? content.html.replace(/<h2 /, tocHtml + '<h2 ') : content.html}</div>
   <aside class="author-box">
     ${picture(site.photo, site.photoAlt?.[lang] || site.name, { sizes: '72px', cls: 'avatar' })}
     <div><p class="muted small">${W.author}</p><p><a href="${U.about(lang)}"><strong>${esc(site.name)}</strong></a></p><p class="muted">${W.authorBio}</p></div>

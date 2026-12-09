@@ -300,3 +300,10 @@ h3, .h3 { font-size: 1.2rem; }
 .faq p a { color: var(--accent); }
 .faq-more { max-width: 860px; margin-bottom: 0; }
 .faq-more p { margin-top: 6px; }
+.toc { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 16px 20px; margin: 0 0 32px; }
+.toc .toc-title { font-weight: 600; margin: 0 0 8px; }
+.toc ol { margin: 0; padding-left: 1.2em; }
+.toc li { margin: 4px 0; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+.post-body h2[id], .post-body h3[id] { scroll-margin-top: 90px; }
