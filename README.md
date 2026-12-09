@@ -21,6 +21,8 @@ Her yazı ve proje için SEO başlığı, meta açıklaması, URL slug'ı, anaht
 - **Yeni proje:** `content/projects/` içine `slug.md` dosyası ekle. Proje içeriği `tr:` ve `en:` altında iki dilde yazılır.
 - **Görseller:** `content/media/` klasörüne koy ve `/media/dosya.jpg` şeklinde kullan. WebP sürümleri otomatik olarak üretilir.
 - **Çalışma alanları:** `content/areas.yml` dosyasında.
+- **Hizmetler (QR menü, drone çekimi vb.):** `content/services.yml` dosyasında. Her hizmetin kendi sayfası otomatik oluşur.
+- **Kapak stilleri:** Görsel yüklenmeyen içeriklere otomatik kapak üretilir. Yazılarda stil kategoriye göre seçilir, istersen `coverStyle` alanından değiştirebilirsin (`circuit`, `network`, `growth`, `blueprint`, `waves`, `bokeh`, `orbits`, `sun`, `layers`, `qr`, `film`, `topo`, `aperture`, `browser`, `hex`).
 - **Site ayarları:** `content/site.yml` dosyasında (e-posta, sosyal bağlantılar, Google Analytics, Search Console).
 - **Sabit sayfa metinleri:** Hakkımda, iletişim gibi sayfaların metinleri `src/i18n.mjs` dosyasında.
 

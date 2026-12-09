@@ -1,6 +1,7 @@
 ---
 slug: tatil-hesap
 order: 1
+coverStyle: sun
 featured: true
 status: active
 url: https://tatilhesap.com

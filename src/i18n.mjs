@@ -328,3 +328,75 @@ export const t = {
     breadcrumbHome: 'Home',
   },
 };
+
+// ---------------------------------------------------------------- Hizmetler (küçük işletmeler)
+t.tr.nav.services = 'Hizmetler';
+t.en.nav.services = 'Services';
+
+t.tr.services = {
+  title: 'Küçük İşletmeler İçin Hizmetler — QR Menü, Mekan Tanıtımı, Drone ve Profesyonel Çekim',
+  description:
+    'Esnaf ve küçük işletmeler için QR menü, mekan tanıtım videosu, drone çekimi, profesyonel fotoğraf-video çekimi ve işletme web sitesi hizmetleri.',
+  h1: 'Küçük İşletmeler İçin Hizmetler',
+  lead:
+    'Kafe, restoran, mağaza ya da salon… İşletmenizin dijitalde doğru görünmesi için menüden tanıtım filmine, havadan çekimden web sitesine kadar uçtan uca destek veriyorum.',
+  homeTitle: 'Küçük işletmeler için',
+  homeLead: 'Esnafın dijitalde güçlü görünmesi için QR menü, tanıtım çekimleri ve web çözümleri.',
+  all: 'Tüm hizmetler',
+  includes: 'Neler dahil?',
+  audience: 'Kimler için?',
+  processTitle: 'Nasıl çalışıyoruz?',
+  process: [
+    { k: '01', title: 'Tanışma', text: 'İşletmenizi, hedefinizi ve ihtiyacınızı kısa bir görüşmede konuşuyoruz.' },
+    { k: '02', title: 'Planlama', text: 'Kapsamı, çekim gününü ve teslim edilecekleri netleştiriyor, teklifi paylaşıyorum.' },
+    { k: '03', title: 'Üretim', text: 'Çekim, tasarım ve kurulum işlerini planlandığı gibi gerçekleştiriyorum.' },
+    { k: '04', title: 'Teslim', text: 'Düzenlenmiş içerikleri ve hazır sistemleri kullanıma uygun biçimde teslim ediyorum.' },
+  ],
+  faqTitle: 'Sık sorulan sorular',
+  faq: [
+    ['Fiyatlar nasıl belirleniyor?', 'Her işletmenin ihtiyacı farklı olduğu için sabit bir fiyat listesi yok. Kısa bir görüşmenin ardından işin kapsamına göre net bir teklif hazırlıyorum.'],
+    ['Birden fazla hizmeti birlikte alabilir miyim?', 'Evet. Örneğin mekan tanıtım çekimi, QR menü fotoğrafları ve drone görüntüleri aynı çekim gününde planlanabilir.'],
+    ['Drone çekimi her yerde yapılabilir mi?', 'Hayır. Drone uçuşları yasal düzenlemelere ve uçuş bölgesi kısıtlamalarına tabidir. Çekim öncesinde konumun uygunluğu ve gerekli izinler birlikte kontrol edilir.'],
+    ['QR menüdeki fiyatları sonradan değiştirebilir miyim?', 'Evet. Menü, fiyat ve ürün değişikliklerinin kolayca yansıtılabileceği şekilde hazırlanır.'],
+  ],
+  cta: 'Teklif iste',
+  ctaTitle: 'İşletmeniz için konuşalım',
+  ctaText: 'Hangi hizmete ihtiyacınız olduğundan emin değilseniz sorun değil. İşletmenizi anlatın, birlikte en uygun çözümü belirleyelim.',
+  note: 'Not',
+  other: 'Diğer hizmetler',
+  back: 'Tüm hizmetler',
+};
+
+t.en.services = {
+  title: 'Services for Small Businesses — QR Menus, Venue Promos, Drone and Professional Shoots',
+  description:
+    'QR menus, venue promo videos, drone filming, professional photo and video production and business websites for local shops and small businesses.',
+  h1: 'Services for Small Businesses',
+  lead:
+    'Café, restaurant, shop or salon — I offer end-to-end support to help your business look right online, from menus and promo films to aerial footage and websites.',
+  homeTitle: 'For small businesses',
+  homeLead: 'QR menus, promo shoots and web solutions that help local businesses stand out online.',
+  all: 'All services',
+  includes: 'What’s included',
+  audience: 'Who it’s for',
+  processTitle: 'How we work',
+  process: [
+    { k: '01', title: 'Intro', text: 'We talk briefly about your business, your goals and what you need.' },
+    { k: '02', title: 'Planning', text: 'We agree on scope, shoot date and deliverables, and I share a quote.' },
+    { k: '03', title: 'Production', text: 'I carry out the shoot, design and setup as planned.' },
+    { k: '04', title: 'Delivery', text: 'You receive edited content and ready-to-use systems.' },
+  ],
+  faqTitle: 'Frequently asked questions',
+  faq: [
+    ['How is pricing decided?', 'Every business has different needs, so there is no fixed price list. After a short conversation I prepare a clear quote based on the scope of work.'],
+    ['Can I combine several services?', 'Yes. For example, a venue promo shoot, QR menu photos and drone footage can all be planned for the same shoot day.'],
+    ['Can drone filming be done anywhere?', 'No. Drone flights are subject to legal regulations and airspace restrictions. Location suitability and any required permissions are checked together before the shoot.'],
+    ['Can I change prices on my QR menu later?', 'Yes. The menu is set up so that price and item changes can be reflected easily.'],
+  ],
+  cta: 'Request a quote',
+  ctaTitle: 'Let’s talk about your business',
+  ctaText: 'Not sure which service you need? That’s fine. Tell me about your business and we’ll find the right solution together.',
+  note: 'Note',
+  other: 'Other services',
+  back: 'All services',
+};

@@ -1,0 +1,213 @@
+# Küçük işletmeler için hizmetler. Yeni hizmet eklemek için listeye yeni bir öğe ekleyin.
+# icon: qr, store, drone, camera, web
+# coverStyle (otomatik kapak stili): qr, film, topo, aperture, browser, hex, waves, bokeh ...
+services:
+  - slug: qr-menu
+    icon: qr
+    coverStyle: qr
+    tr:
+      title: QR Menü
+      summary: Kafe, restoran ve barlar için telefondan hızlıca açılan, sade ve güncellenebilir dijital menü.
+      intro: Müşterileriniz masadaki QR kodu okuttuğunda menünüz saniyeler içinde telefonlarında açılır. Menü baskı maliyetini azaltır, fiyat ve ürün değişikliklerini hızlıca yansıtmanızı sağlar.
+      includes:
+        - Mobil uyumlu, hızlı açılan dijital menü sayfası
+        - İşletmenize ait QR kod ve masa/duvar için baskıya hazır tasarım
+        - Kategoriler, ürün açıklamaları ve fiyatlar
+        - İsteğe bağlı ürün ve yemek fotoğrafları
+        - Turistler için Türkçe ve İngilizce menü seçeneği
+        - Fiyat ve ürün güncellemeleri için pratik bir yapı
+      audience:
+        - Kafeler
+        - Restoranlar
+        - Barlar ve pastaneler
+        - Otel ve pansiyonlar
+      seoTitle: QR Menü Hazırlama — Kafe ve Restoranlar İçin Dijital Menü
+      seoDescription: Kafe, restoran ve barlar için mobil uyumlu QR menü. Baskıya hazır QR kod, ürün fotoğrafları ve Türkçe-İngilizce menü seçeneği.
+      focusKeyword: QR menü
+    en:
+      title: QR Menu
+      summary: A clean, fast-loading digital menu for cafés, restaurants and bars that is easy to keep up to date.
+      intro: When guests scan the QR code on the table, your menu opens on their phone in seconds. It reduces printing costs and lets you reflect price and product changes quickly.
+      includes:
+        - Mobile-friendly, fast-loading digital menu page
+        - Your own QR code with print-ready table/wall designs
+        - Categories, item descriptions and prices
+        - Optional product and food photography
+        - Turkish and English menu for international guests
+        - A practical setup for updating prices and items
+      audience:
+        - Cafés
+        - Restaurants
+        - Bars and patisseries
+        - Hotels and guesthouses
+      seoTitle: QR Menu Design — Digital Menus for Cafés and Restaurants
+      seoDescription: Mobile-friendly QR menus for cafés, restaurants and bars, with print-ready QR codes, food photography and Turkish-English menu options.
+      focusKeyword: QR menu
+
+  - slug: mekan-tanitimi
+    icon: store
+    coverStyle: film
+    tr:
+      title: Mekan Tanıtımı
+      summary: İşletmenizin atmosferini, ürünlerini ve ekibini anlatan tanıtım videosu ve fotoğrafları.
+      intro: İnsanlar bir mekâna gitmeden önce onu internette görmek ister. Mekânınızın havasını doğru yansıtan bir tanıtım videosu ve fotoğraf seti; sosyal medyada, Google'da ve web sitenizde güçlü bir ilk izlenim bırakır.
+      includes:
+        - Mekânın atmosferini anlatan tanıtım videosu
+        - Instagram ve TikTok için dikey kısa videolar (Reels)
+        - İç ve dış mekân, ürün ve ekip fotoğrafları
+        - Google İşletme Profili için güncel görseller
+        - Çekim öncesi planlama ve senaryo
+        - Kurgu, renk düzenleme ve müzik seçimi
+      audience:
+        - Kafe ve restoranlar
+        - Butik mağazalar
+        - Kuaför ve güzellik salonları
+        - Spor salonları ve stüdyolar
+      seoTitle: Mekan Tanıtım Videosu ve Fotoğraf Çekimi — Küçük İşletmeler İçin
+      seoDescription: Kafe, restoran, mağaza ve salonlar için mekan tanıtım videosu, Reels ve fotoğraf çekimi. Planlama, çekim ve kurgu tek elden.
+      focusKeyword: mekan tanıtım videosu
+    en:
+      title: Venue Promotion
+      summary: Promotional video and photography that capture your venue's atmosphere, products and team.
+      intro: People want to see a place online before they visit. A promo video and photo set that captures your venue's atmosphere makes a strong first impression on social media, on Google and on your website.
+      includes:
+        - Promotional video capturing your venue's atmosphere
+        - Vertical short-form videos for Instagram and TikTok (Reels)
+        - Interior, exterior, product and team photography
+        - Fresh visuals for your Google Business Profile
+        - Pre-shoot planning and storyboard
+        - Editing, colour grading and music selection
+      audience:
+        - Cafés and restaurants
+        - Boutique shops
+        - Hair and beauty salons
+        - Gyms and studios
+      seoTitle: Venue Promo Videos and Photography for Small Businesses
+      seoDescription: Promo videos, Reels and photography for cafés, restaurants, shops and salons — planning, shooting and editing in one place.
+      focusKeyword: venue promo video
+
+  - slug: drone-cekimi
+    icon: drone
+    coverStyle: topo
+    tr:
+      title: Drone Çekimi
+      summary: İşletmenizi, konumunuzu ve çevresini havadan gösteren etkileyici fotoğraf ve videolar.
+      intro: Havadan çekimler bir mekânın büyüklüğünü, konumunu ve çevresini tek karede anlatır. Otel, kamp alanı, restoran bahçesi, inşaat projesi veya etkinlik tanıtımlarında güçlü ve akılda kalıcı görüntüler sağlar.
+      includes:
+        - Havadan fotoğraf ve video çekimi
+        - Mekân, arazi ve çevre tanıtım görüntüleri
+        - Tanıtım filmlerine eklenecek açılış ve geçiş planları
+        - Etkinlik ve organizasyon görüntüleri
+        - Kurgu ve renk düzenleme
+        - Çekim öncesi konum ve uçuş uygunluğu kontrolü
+      audience:
+        - Otel, pansiyon ve kamp alanları
+        - Restoran ve bahçeli mekânlar
+        - Emlak ve inşaat projeleri
+        - Etkinlik ve organizasyonlar
+      note: Drone uçuşları yasal düzenlemelere ve uçuş bölgesi kısıtlamalarına tabidir. Çekim öncesinde konumun uygunluğu ve gerekli izinler birlikte kontrol edilir.
+      seoTitle: Drone Çekimi — İşletme, Mekan ve Etkinlikler İçin Havadan Görüntü
+      seoDescription: Otel, restoran, emlak ve etkinlikler için drone ile havadan fotoğraf ve video çekimi. Konum ve uçuş uygunluğu çekim öncesinde kontrol edilir.
+      focusKeyword: drone çekimi
+    en:
+      title: Drone Filming
+      summary: Striking aerial photos and videos that show your business, its location and its surroundings.
+      intro: Aerial footage shows a venue's scale, location and surroundings in a single frame. It creates strong, memorable visuals for hotels, campsites, restaurant gardens, construction projects and events.
+      includes:
+        - Aerial photography and video
+        - Venue, land and surroundings footage
+        - Opening and transition shots for promo films
+        - Event and organisation coverage
+        - Editing and colour grading
+        - Pre-shoot location and flight suitability check
+      audience:
+        - Hotels, guesthouses and campsites
+        - Restaurants and garden venues
+        - Real estate and construction projects
+        - Events
+      note: Drone flights are subject to legal regulations and airspace restrictions. Location suitability and any required permissions are checked together before the shoot.
+      seoTitle: Drone Filming — Aerial Footage for Businesses, Venues and Events
+      seoDescription: Aerial drone photography and video for hotels, restaurants, real estate and events. Location and flight suitability are checked before every shoot.
+      focusKeyword: drone filming
+
+  - slug: profesyonel-cekim
+    icon: camera
+    coverStyle: aperture
+    tr:
+      title: Profesyonel Fotoğraf ve Video Çekimi
+      summary: Ürün, yemek, portre ve kurumsal içerikler için kamera arkası deneyimiyle planlanan çekimler.
+      intro: Radyo, Televizyon ve Sinema eğitimimden gelen kamera arkası bakışıyla; ışığı, kadrajı ve anlatımı önceden planlanan çekimler yapıyorum. Amaç, işletmenizin ve ürünlerinizin en doğru hâliyle görünmesi.
+      includes:
+        - Ürün fotoğrafçılığı (e-ticaret ve katalog)
+        - Yemek ve menü fotoğrafları
+        - Ekip ve portre çekimleri
+        - Kurumsal tanıtım ve röportaj videoları
+        - Sosyal medya için içerik çekimi
+        - Fotoğraf düzenleme, kurgu ve renk düzenleme
+      audience:
+        - E-ticaret satıcıları
+        - Restoran ve kafeler
+        - Butik markalar ve üreticiler
+        - Serbest çalışanlar ve ofisler
+      seoTitle: Profesyonel Fotoğraf ve Video Çekimi — Ürün, Yemek ve Kurumsal
+      seoDescription: Ürün, yemek, portre ve kurumsal tanıtım için profesyonel fotoğraf ve video çekimi. Planlama, çekim, düzenleme ve kurgu.
+      focusKeyword: profesyonel fotoğraf çekimi
+    en:
+      title: Professional Photo & Video
+      summary: Planned shoots for product, food, portrait and corporate content, backed by behind-the-camera experience.
+      intro: With the behind-the-camera perspective from my Radio, Television and Film studies, I plan light, framing and storytelling before every shoot. The goal is to show your business and products at their best.
+      includes:
+        - Product photography (e-commerce and catalogue)
+        - Food and menu photography
+        - Team and portrait shoots
+        - Corporate promo and interview videos
+        - Content shoots for social media
+        - Photo retouching, video editing and colour grading
+      audience:
+        - E-commerce sellers
+        - Restaurants and cafés
+        - Boutique brands and makers
+        - Freelancers and offices
+      seoTitle: Professional Photo & Video Production — Product, Food and Corporate
+      seoDescription: Professional photo and video production for products, food, portraits and corporate promos — planning, shooting, retouching and editing.
+      focusKeyword: professional photography
+
+  - slug: isletme-web-sitesi
+    icon: web
+    coverStyle: browser
+    tr:
+      title: İşletme Web Sitesi ve Google Görünürlüğü
+      summary: Küçük işletmeler için hızlı, mobil uyumlu bir web sitesi ve Google'da bulunabilirlik.
+      intro: Müşterileriniz sizi önce Google'da ve haritalarda arıyor. Sade bir web sitesi ve düzenli bir Google İşletme Profili; adresinizi, çalışma saatlerinizi, menünüzü ve iletişim bilgilerinizi doğru biçimde öne çıkarır.
+      includes:
+        - Mobil uyumlu, hızlı açılan tanıtım web sitesi
+        - Google İşletme Profili kurulumu ve düzenlenmesi
+        - Temel SEO, site haritası ve Google Search Console kurulumu
+        - WhatsApp, telefon ve yol tarifi bağlantıları
+        - QR menü ve tanıtım içerikleriyle entegrasyon
+      audience:
+        - Esnaf ve yerel işletmeler
+        - Kafe ve restoranlar
+        - Hizmet sağlayıcılar
+        - Yeni açılan işletmeler
+      seoTitle: İşletme Web Sitesi ve Google İşletme Profili — Küçük İşletmeler İçin
+      seoDescription: Esnaf ve küçük işletmeler için mobil uyumlu web sitesi, Google İşletme Profili düzenlemesi ve temel SEO kurulumu.
+      focusKeyword: işletme web sitesi
+    en:
+      title: Business Website & Google Visibility
+      summary: A fast, mobile-friendly website and better visibility on Google for small businesses.
+      intro: Customers look for you on Google and on maps first. A simple website and a well-maintained Google Business Profile put your address, opening hours, menu and contact details front and centre.
+      includes:
+        - Fast, mobile-friendly business website
+        - Google Business Profile setup and optimisation
+        - Basic SEO, sitemap and Google Search Console setup
+        - WhatsApp, phone and directions links
+        - Integration with your QR menu and promo content
+      audience:
+        - Local shops and businesses
+        - Cafés and restaurants
+        - Service providers
+        - Newly opened businesses
+      seoTitle: Small Business Websites and Google Business Profile Setup
+      seoDescription: Mobile-friendly websites, Google Business Profile optimisation and basic SEO setup for local shops and small businesses.
+      focusKeyword: small business website

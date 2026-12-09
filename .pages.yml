@@ -83,6 +83,26 @@ content:
       - name: image
         label: Kapak görseli (boşsa otomatik kapak üretilir)
         type: image
+      - name: coverStyle
+        label: Otomatik kapak stili (boşsa kategoriye göre seçilir)
+        type: select
+        options:
+          values:
+            - hex
+            - circuit
+            - network
+            - growth
+            - blueprint
+            - waves
+            - bokeh
+            - orbits
+            - sun
+            - layers
+            - qr
+            - film
+            - topo
+            - aperture
+            - browser
       - name: imageAlt
         label: Görsel ALT metni
         type: string
@@ -142,6 +162,26 @@ content:
       - name: image
         label: Proje görseli (boşsa otomatik kapak üretilir)
         type: image
+      - name: coverStyle
+        label: Otomatik kapak stili (görsel yüklenmezse kullanılır)
+        type: select
+        options:
+          values:
+            - hex
+            - circuit
+            - network
+            - growth
+            - blueprint
+            - waves
+            - bokeh
+            - orbits
+            - sun
+            - layers
+            - qr
+            - film
+            - topo
+            - aperture
+            - browser
       - name: ogImage
         label: Sosyal medya paylaşım görseli (1200×630, boşsa otomatik üretilir)
         type: image
@@ -213,6 +253,138 @@ content:
           - name: body
             label: Detay sayfası metni (Markdown)
             type: text
+  - name: services
+    label: Hizmetler (küçük işletmeler)
+    type: file
+    path: content/services.yml
+    format: yaml
+    fields:
+      - name: services
+        label: Hizmetler
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: URL slug
+            type: string
+            required: true
+          - name: icon
+            label: İkon
+            type: select
+            options:
+              values:
+                - qr
+                - store
+                - drone
+                - camera
+                - web
+                - search
+                - ai
+                - cube
+                - growth
+          - name: image
+            label: Görsel (boşsa otomatik kapak)
+            type: image
+          - name: coverStyle
+            label: Otomatik kapak stili (görsel yüklenmezse kullanılır)
+            type: select
+            options:
+              values:
+                - hex
+                - circuit
+                - network
+                - growth
+                - blueprint
+                - waves
+                - bokeh
+                - orbits
+                - sun
+                - layers
+                - qr
+                - film
+                - topo
+                - aperture
+                - browser
+          - name: draft
+            label: Taslak (yayınlanmaz)
+            type: boolean
+            default: false
+          - name: tr
+            label: Türkçe
+            type: object
+            fields:
+              - name: title
+                label: Hizmet adı
+                type: string
+                required: true
+              - name: summary
+                label: Kısa açıklama
+                type: text
+                required: true
+              - name: intro
+                label: Giriş metni
+                type: text
+              - name: includes
+                label: Neler dahil?
+                type: string
+                list: true
+              - name: audience
+                label: Kimler için?
+                type: string
+                list: true
+              - name: note
+                label: Not (isteğe bağlı)
+                type: text
+              - name: seoTitle
+                label: SEO başlığı
+                type: string
+              - name: seoDescription
+                label: Meta açıklaması (70–160 karakter)
+                type: text
+              - name: focusKeyword
+                label: Anahtar kelime odağı
+                type: string
+              - name: imageAlt
+                label: Görsel ALT metni
+                type: string
+          - name: en
+            label: English
+            type: object
+            fields:
+              - name: title
+                label: Hizmet adı
+                type: string
+                required: true
+              - name: summary
+                label: Kısa açıklama
+                type: text
+                required: true
+              - name: intro
+                label: Giriş metni
+                type: text
+              - name: includes
+                label: Neler dahil?
+                type: string
+                list: true
+              - name: audience
+                label: Kimler için?
+                type: string
+                list: true
+              - name: note
+                label: Not (isteğe bağlı)
+                type: text
+              - name: seoTitle
+                label: SEO başlığı
+                type: string
+              - name: seoDescription
+                label: Meta açıklaması (70–160 karakter)
+                type: text
+              - name: focusKeyword
+                label: Anahtar kelime odağı
+                type: string
+              - name: imageAlt
+                label: Görsel ALT metni
+                type: string
   - name: areas
     label: Çalışma Alanları
     type: file

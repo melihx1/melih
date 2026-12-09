@@ -34,6 +34,10 @@
   // İletişim formu: e-posta uygulamasında hazır taslak açar
   const form = document.getElementById('contact-form');
   if (form) {
+    // ?topic=hizmet-slug ile gelindiyse konuyu önceden seç
+    const topic = new URLSearchParams(location.search).get('topic');
+    const opt = topic && form.querySelector(`option[data-slug="${CSS.escape(topic)}"]`);
+    if (opt) opt.selected = true;
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       let ok = true;
