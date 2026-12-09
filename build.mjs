@@ -977,7 +977,7 @@ async function build() {
   write('index.html', `<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(site.name)}</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="${abs('/tr/')}">
 <link rel="alternate" hreflang="tr" href="${abs('/tr/')}"><link rel="alternate" hreflang="en" href="${abs('/en/')}"><link rel="alternate" hreflang="x-default" href="${abs('/tr/')}">
-<meta http-equiv="refresh" content="0; url=/tr/"></head><body><p><a href="/tr/">Türkçe</a> · <a href="/en/" lang="en">English</a></p></body></html>`);
+${site.googleVerification ? `<meta name="google-site-verification" content="${esc(site.googleVerification)}">` : ''}<meta http-equiv="refresh" content="0; url=/tr/"></head><body><p><a href="/tr/">Türkçe</a> · <a href="/en/" lang="en">English</a></p></body></html>`);
 
   // Sitemap + robots
   const urls = sitemap
