@@ -290,3 +290,5 @@ h3, .h3 { font-size: 1.2rem; }
 .faq summary::after { content: '+'; color: var(--accent); font-size: 1.3rem; line-height: 1; }
 .faq details[open] summary::after { content: '–'; }
 .faq p { margin-top: 10px; color: var(--muted); }
+
+.area-link { margin-top: 16px; }

@@ -86,7 +86,8 @@ const posts = fs
 
 const services = (readYaml('services.yml').services || [])
   .filter((x) => x && !x.draft)
-  .map((x) => ({ ...x, slug: slugify(x.slug || x.tr?.title), coverStyle: PALETTES[x.coverStyle] ? x.coverStyle : 'hex' }));
+  .map((x) => ({ ...x, slug: slugify(x.slug || x.tr?.title), group: x.group === 'digital' ? 'digital' : 'smb', coverStyle: PALETTES[x.coverStyle] ? x.coverStyle : 'hex' }));
+const SERVICE_GROUPS = ['smb', 'digital'];
 
 // ---------------------------------------------------------------- URL'ler
 const U = {
@@ -452,7 +453,7 @@ function pageHome(lang) {
 
 <section class="container section">
   ${sectionHead(L.services.homeTitle, L.services.homeLead, U.services(lang), L.services.all)}
-  <div class="grid-services">${services.map((x) => serviceCard(x, lang)).join('')}</div>
+  <div class="grid-services">${services.filter((x) => x.group === 'smb').map((x) => serviceCard(x, lang)).join('')}</div>
 </section>
 
 <section class="container section">
@@ -530,7 +531,10 @@ ${areas
     (a) => `<article class="area" id="${slugify(a.en?.title || a.tr.title)}">
   <div class="area-icon">${icon(a.icon, 28)}</div>
   <div><h2>${esc(a[lang].title)}</h2><p class="muted">${esc(a[lang].intro || '')}</p>
-  <ul class="checklist">${(a[lang].items || []).map((i) => `<li>${esc(i)}</li>`).join('')}</ul></div>
+  <ul class="checklist">${(a[lang].items || []).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${(() => {
+    const svc = services.find((x) => x.area === a.icon);
+    return svc ? `<p class="area-link"><a class="link-arrow" href="${U.service(lang, svc.slug)}">${L.services.related}: ${esc((svc[lang] || svc.tr).title)} ${icon('arrow', 16)}</a></p>` : '';
+  })()}</div>
 </article>`
   )
   .join('\n')}
@@ -696,7 +700,12 @@ function pageServices(lang) {
   const p = U.services(lang);
   const body = `
 <section class="container page-head"><h1>${S.h1}</h1><p class="lead">${S.lead}</p></section>
-<section class="container section-tight"><div class="grid-services">${services.map((x) => serviceCard(x, lang)).join('')}</div></section>
+${SERVICE_GROUPS.map((g, i) => {
+    const list = services.filter((x) => x.group === g);
+    return list.length
+      ? `<section class="container ${i ? 'section' : 'section-tight'}" id="${g}">${sectionHead(S.groups[g].title, S.groups[g].lead)}<div class="grid-services">${list.map((x) => serviceCard(x, lang)).join('')}</div></section>`
+      : '';
+  }).join('\n')}
 <section class="container section"><h2>${S.processTitle}</h2><div class="mt">${processHtml(lang)}</div></section>
 <section class="container section">
   <h2>${S.faqTitle}</h2>
@@ -724,7 +733,7 @@ function pageService(x, lang) {
   const p = U.service(lang, x.slug);
   const title = c.seoTitle || `${c.title} — ${site.name}`;
   const description = c.seoDescription || c.summary;
-  const others = services.filter((y) => y !== x);
+  const others = services.filter((y) => y !== x && y.group === x.group);
   const body = `
 <article class="container service-page">
   <header class="page-head">
@@ -797,9 +806,12 @@ function pageContact(lang) {
     <h2 class="h3">${C.formTitle}</h2>
     <label>${C.name}<input name="name" autocomplete="name" required></label>
     <label>${C.email}<input name="email" type="email" autocomplete="email" required></label>
-    <label>${C.topic}<select name="topic">${C.topics.slice(0, 3).map((x) => `<option>${x}</option>`).join('')}${services
-      .map((x) => `<option value="${esc((x[lang] || x.tr).title)}" data-slug="${x.slug}">${esc((x[lang] || x.tr).title)}</option>`)
-      .join('')}<option>${C.topics[3]}</option></select></label>
+    <label>${C.topic}<select name="topic">${C.topics.slice(0, 3).map((x) => `<option>${x}</option>`).join('')}${SERVICE_GROUPS.map(
+      (g) => `<optgroup label="${esc(L.services.groups[g].title)}">${services
+        .filter((x) => x.group === g)
+        .map((x) => `<option value="${esc((x[lang] || x.tr).title)}" data-slug="${x.slug}">${esc((x[lang] || x.tr).title)}</option>`)
+        .join('')}</optgroup>`
+    ).join('')}<option>${C.topics[3]}</option></select></label>
     <label>${C.message}<textarea name="message" rows="6" required></textarea></label>
     <button class="btn btn-primary btn-block" type="submit">${icon('mail', 18)} ${C.send}</button>
     <p class="muted small">${C.formNote}</p>

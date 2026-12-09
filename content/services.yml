@@ -1,8 +1,11 @@
 # Küçük işletmeler için hizmetler. Yeni hizmet eklemek için listeye yeni bir öğe ekleyin.
-# icon: qr, store, drone, camera, web
+# group: smb (küçük işletmeler) veya digital (dijital proje ve danışmanlık)
+# area: ilgili çalışma alanının ikonu (web, ai, growth, camera, search, cube) — Çalışma Alanları sayfasında bağlantı oluşturur
+# icon: qr, store, drone, camera, web, ai, growth, search, cube
 # coverStyle (otomatik kapak stili): qr, film, topo, aperture, browser, hex, waves, bokeh ...
 services:
   - slug: qr-menu
+    group: smb
     icon: qr
     coverStyle: qr
     tr:
@@ -45,6 +48,7 @@ services:
       focusKeyword: QR menu
 
   - slug: mekan-tanitimi
+    group: smb
     icon: store
     coverStyle: film
     tr:
@@ -87,6 +91,7 @@ services:
       focusKeyword: venue promo video
 
   - slug: drone-cekimi
+    group: smb
     icon: drone
     coverStyle: topo
     tr:
@@ -131,6 +136,7 @@ services:
       focusKeyword: drone filming
 
   - slug: profesyonel-cekim
+    group: smb
     icon: camera
     coverStyle: aperture
     tr:
@@ -173,6 +179,7 @@ services:
       focusKeyword: professional photography
 
   - slug: isletme-web-sitesi
+    group: smb
     icon: web
     coverStyle: browser
     tr:
@@ -211,3 +218,257 @@ services:
       seoTitle: Small Business Websites and Google Business Profile Setup
       seoDescription: Mobile-friendly websites, Google Business Profile optimisation and basic SEO setup for local shops and small businesses.
       focusKeyword: small business website
+
+  - slug: dijital-platform-gelistirme
+    group: digital
+    area: web
+    icon: web
+    coverStyle: blueprint
+    tr:
+      title: Dijital Proje ve Platform Geliştirme
+      summary: Bir fikri, insanların gerçekten kullanabileceği bir web sitesine, platforma ya da dijital ürüne dönüştürmek.
+      intro: Aklınızda bir web platformu, bir araç ya da yeni bir dijital ürün fikri varsa; fikri netleştirmekten ilk çalışan sürüme kadar süreci birlikte planlıyor ve hayata geçiriyoruz. Önce küçük ve işe yarayan bir sürüm, ardından kullanıcı geri bildirimiyle büyüme.
+      includes:
+        - Fikir analizi ve proje konsepti
+        - Kullanıcı akışı ve ekran taslakları
+        - İlk çalışan sürüm (MVP) planlaması ve geliştirme
+        - Web siteleri ve internet platformları
+        - Hız, mobil uyumluluk ve SEO altyapısı
+        - Yayın sonrası ölçüm ve geliştirme planı
+      audience:
+        - Fikrini hayata geçirmek isteyen girişimciler
+        - Dijital ürün geliştirmek isteyen işletmeler
+        - Mevcut sitesini yenilemek isteyenler
+      seoTitle: Dijital Proje ve Platform Geliştirme — Fikirden Çalışan Ürüne
+      seoDescription: Web platformu ve dijital ürün fikirleri için proje konsepti, planlama, MVP geliştirme ve yayın sonrası iyileştirme desteği.
+      focusKeyword: dijital proje geliştirme
+    en:
+      title: Digital Projects & Platform Development
+      summary: Turning an idea into a website, platform or digital product that people can actually use.
+      intro: If you have an idea for a web platform, a tool or a new digital product, we plan and build it together — from clarifying the idea to the first working version. Start with something small that works, then grow it with user feedback.
+      includes:
+        - Idea analysis and project concept
+        - User flows and screen wireframes
+        - Planning and building a first working version (MVP)
+        - Websites and online platforms
+        - Speed, mobile-friendliness and SEO foundations
+        - Post-launch measurement and improvement plan
+      audience:
+        - Founders who want to bring an idea to life
+        - Businesses building a digital product
+        - Anyone looking to rebuild an existing site
+      seoTitle: Digital Project & Platform Development — From Idea to Working Product
+      seoDescription: Project concept, planning, MVP development and post-launch improvement for web platforms and digital product ideas.
+      focusKeyword: digital project development
+
+  - slug: yapay-zeka-ve-otomasyon
+    group: digital
+    area: ai
+    icon: ai
+    coverStyle: network
+    tr:
+      title: Yapay Zekâ ve Otomasyon Çözümleri
+      summary: Tekrarlayan işleri azaltan, ekibinizin zamanını değerli işlere ayıran yapay zekâ ve otomasyon kurulumları.
+      intro: Her gün tekrar eden e-postalar, raporlar, veri girişleri ve içerik hazırlıkları zamanınızın önemli bir bölümünü alıyor olabilir. İş süreçlerinizi birlikte inceliyor, yapay zekâ ve otomasyonun gerçekten fayda sağlayacağı noktaları belirliyor ve küçük, ölçülebilir adımlarla uyguluyoruz.
+      includes:
+        - İş süreçlerinin incelenmesi ve otomasyon fırsatlarının belirlenmesi
+        - Yapay zekâ araçlarının mevcut iş akışına entegrasyonu
+        - Tekrarlayan görevler için otomasyon kurulumları
+        - İçerik, e-posta ve raporlama süreçlerinde yapay zekâ desteği
+        - Ekip için kullanım rehberi ve prompt şablonları
+        - Pilot uygulama ve sonuçların ölçülmesi
+      audience:
+        - Küçük ve orta ölçekli işletmeler
+        - Ajanslar ve serbest çalışanlar
+        - Zamanını tekrarlayan işlere harcayan ekipler
+      note: Yapay zekâ destekli süreçlerde, özellikle müşteriye giden içeriklerde ve kritik kararlarda son kontrolün bir insanda kalacağı şekilde kurulum yapılır; veri gizliliği ayrıca değerlendirilir.
+      seoTitle: Yapay Zekâ ve Otomasyon Çözümleri — İş Süreçlerinde Verimlilik
+      seoDescription: İşletmeler için yapay zekâ entegrasyonu ve iş süreci otomasyonu. Süreç analizi, araç kurulumu, pilot uygulama ve ölçüm.
+      focusKeyword: yapay zekâ ve otomasyon
+    en:
+      title: AI & Automation Solutions
+      summary: AI and automation setups that cut repetitive work and free your team for more valuable tasks.
+      intro: Repetitive emails, reports, data entry and content prep may be taking up a large share of your time. We review your workflows together, identify where AI and automation will genuinely help, and implement them in small, measurable steps.
+      includes:
+        - Workflow review and identifying automation opportunities
+        - Integrating AI tools into existing workflows
+        - Automations for repetitive tasks
+        - AI support for content, email and reporting
+        - Usage guides and prompt templates for your team
+        - Pilot rollout and measuring results
+      audience:
+        - Small and medium-sized businesses
+        - Agencies and freelancers
+        - Teams spending time on repetitive work
+      note: AI-assisted workflows are set up so that a person keeps the final check, especially for customer-facing content and critical decisions; data privacy is assessed separately.
+      seoTitle: AI & Automation Solutions — Productivity in Business Workflows
+      seoDescription: AI integration and workflow automation for businesses — process review, tool setup, pilot rollout and measurement.
+      focusKeyword: AI and automation
+
+  - slug: dijital-girisimcilik-ve-is-gelistirme
+    group: digital
+    area: growth
+    icon: growth
+    coverStyle: growth
+    tr:
+      title: Dijital Girişimcilik ve İş Geliştirme
+      summary: Yeni bir internet girişimi fikrini değerlendirmek, iş modelini netleştirmek ve mevcut projeleri büyütmek için birlikte çalışmak.
+      intro: Bir girişim fikriniz ya da büyümesi gereken bir projeniz varsa, fikri doğrulamaktan iş modelini netleştirmeye kadar yapılandırılmış bir bakış sunuyorum. Amaç, zaman ve para harcamadan önce doğru soruları sormak.
+      includes:
+        - Girişim fikrinin değerlendirilmesi ve doğrulama planı
+        - Dijital iş modeli ve gelir modeli seçenekleri
+        - Rakip ve pazar araştırması
+        - Mevcut projelerin analiz edilmesi ve geliştirme önerileri
+        - Global pazara yönelik platform fikirleri
+        - Yol haritası ve önceliklendirme
+      audience:
+        - Fikir aşamasındaki girişimciler
+        - Dijital tarafını büyütmek isteyen işletmeler
+        - Mevcut bir web projesini geliştirmek isteyenler
+      seoTitle: Dijital Girişimcilik ve İş Geliştirme — Fikir Doğrulama ve İş Modeli
+      seoDescription: Girişim fikri doğrulama, dijital iş modeli, pazar araştırması ve mevcut projelerin geliştirilmesi için iş birliği.
+      focusKeyword: dijital girişimcilik
+    en:
+      title: Digital Entrepreneurship & Business Development
+      summary: Working together to evaluate a new internet venture, clarify the business model and grow existing projects.
+      intro: If you have a venture idea or a project that needs to grow, I offer a structured view — from validating the idea to clarifying the business model. The goal is to ask the right questions before spending time and money.
+      includes:
+        - Venture idea evaluation and validation plan
+        - Digital business and revenue model options
+        - Competitor and market research
+        - Analysis of existing projects with improvement suggestions
+        - Platform ideas for global markets
+        - Roadmap and prioritisation
+      audience:
+        - Founders at the idea stage
+        - Businesses growing their digital side
+        - Owners of an existing web project
+      seoTitle: Digital Entrepreneurship & Business Development — Validation and Business Models
+      seoDescription: Collaboration on venture idea validation, digital business models, market research and improving existing projects.
+      focusKeyword: digital entrepreneurship
+
+  - slug: gorsel-medya-ve-icerik-uretimi
+    group: digital
+    area: camera
+    icon: camera
+    coverStyle: hex
+    tr:
+      title: Görsel Medya ve İçerik Üretimi
+      summary: Markanız için tutarlı bir görsel dil ve düzenli dijital içerik; fikirden çekime, kurgudan yayına.
+      intro: Tek seferlik çekimlerin ötesinde, markanızın sosyal medyada ve web'de tutarlı görünmesi için içerik planı ve görsel dil oluşturuyoruz. Kamera arkası eğitimimden gelen planlama alışkanlığıyla her içeriğin bir amacı oluyor.
+      includes:
+        - Marka için görsel dil ve içerik yönü
+        - Aylık içerik planı ve çekim takvimi
+        - Sosyal medya için fotoğraf ve kısa video üretimi
+        - Kurgu, renk düzenleme ve altyazı
+        - Yaratıcı medya ve kampanya projeleri
+        - Web sitesi ve blog için görsel içerik
+      audience:
+        - Sosyal medyada düzenli içerik isteyen markalar
+        - Yeni kurulan markalar
+        - Kampanya ya da lansman hazırlığındaki işletmeler
+      seoTitle: Görsel Medya ve İçerik Üretimi — Sosyal Medya ve Marka İçerikleri
+      seoDescription: Markalar için görsel dil, içerik planı, sosyal medya fotoğraf ve video üretimi, kurgu ve yaratıcı medya projeleri.
+      focusKeyword: içerik üretimi
+    en:
+      title: Visual Media & Content Production
+      summary: A consistent visual language and regular digital content for your brand — from idea to shoot, edit and publish.
+      intro: Beyond one-off shoots, we build a content plan and visual language so your brand looks consistent on social media and the web. With the planning habits from my behind-the-camera training, every piece of content has a purpose.
+      includes:
+        - Visual language and content direction for your brand
+        - Monthly content plan and shoot calendar
+        - Photo and short-form video for social media
+        - Editing, colour grading and subtitles
+        - Creative media and campaign projects
+        - Visual content for websites and blogs
+      audience:
+        - Brands wanting regular social content
+        - Newly launched brands
+        - Businesses preparing a campaign or launch
+      seoTitle: Visual Media & Content Production — Social Media and Brand Content
+      seoDescription: Visual language, content planning, social media photo and video production, editing and creative media projects for brands.
+      focusKeyword: content production
+
+  - slug: dijital-pazarlama-ve-seo
+    group: digital
+    area: search
+    icon: search
+    coverStyle: waves
+    tr:
+      title: Dijital Pazarlama ve SEO
+      summary: Web sitenizin doğru kişilere ulaşması için teknik SEO, içerik stratejisi ve görünürlük çalışmaları.
+      intro: İyi bir web sitesi, bulunamıyorsa amacına ulaşamaz. Sitenizin teknik altyapısını inceliyor, arama niyetine uygun içerik stratejisi kuruyor ve görünürlüğünüzü ölçülebilir adımlarla geliştiriyoruz.
+      includes:
+        - Teknik SEO denetimi (hız, indeksleme, site haritası, yapısal veri)
+        - Anahtar kelime ve arama niyeti araştırması
+        - İçerik stratejisi ve blog planı
+        - Sayfa başlıkları, meta açıklamalar ve iç bağlantı düzeni
+        - Google Search Console ve Analytics 4 kurulumu
+        - Çok dilli siteler için hreflang yapılandırması
+      audience:
+        - Ziyaretçi sayısını artırmak isteyen web siteleri
+        - Yeni yayına alınan siteler
+        - E-ticaret ve içerik siteleri
+      note: Hiçbir SEO çalışması arama sonuçlarında belirli bir sıralamayı garanti etmez; amaç sağlam bir teknik temel ve kullanıcıya gerçekten faydalı içeriktir.
+      seoTitle: Dijital Pazarlama ve SEO — Teknik SEO ve İçerik Stratejisi
+      seoDescription: Teknik SEO denetimi, anahtar kelime araştırması, içerik stratejisi, Search Console ve Analytics kurulumu ile web sitesi görünürlüğü.
+      focusKeyword: SEO hizmeti
+    en:
+      title: Digital Marketing & SEO
+      summary: Technical SEO, content strategy and visibility work so your website reaches the right people.
+      intro: A good website can't do its job if nobody finds it. We review your site's technical foundations, build a content strategy around search intent and improve your visibility in measurable steps.
+      includes:
+        - Technical SEO audit (speed, indexing, sitemap, structured data)
+        - Keyword and search intent research
+        - Content strategy and blog plan
+        - Page titles, meta descriptions and internal linking
+        - Google Search Console and Analytics 4 setup
+        - hreflang setup for multilingual sites
+      audience:
+        - Websites wanting more visitors
+        - Newly launched sites
+        - E-commerce and content sites
+      note: No SEO work can guarantee a specific ranking in search results; the goal is a solid technical foundation and content that genuinely helps users.
+      seoTitle: Digital Marketing & SEO — Technical SEO and Content Strategy
+      seoDescription: Technical SEO audits, keyword research, content strategy, Search Console and Analytics setup to improve website visibility.
+      focusKeyword: SEO services
+
+  - slug: 3d-baski-ve-dijital-uretim
+    group: digital
+    area: cube
+    icon: cube
+    coverStyle: layers
+    tr:
+      title: 3D Baskı ve Dijital Üretim
+      summary: Fikirleri prototipe, dijital tasarımları fiziksel ürünlere dönüştürmek için 3D baskı danışmanlığı ve üretim desteği.
+      intro: Deker3D girişimiyle edindiğim deneyimle; bir ürün fikrini dijital tasarımdan elde tutulabilen bir prototipe dönüştürme sürecinde destek veriyorum. Hangi teknolojinin ve malzemenin uygun olduğunu birlikte belirliyor, test ve revizyon döngüsünü planlıyoruz.
+      includes:
+        - Prototip ve özel parça fikirlerinin değerlendirilmesi
+        - 3D tasarım ve baskıya hazırlık süreci
+        - Teknoloji ve malzeme seçimi (PLA, PETG, reçine vb.)
+        - Prototip test ve revizyon planı
+        - Fiziksel ürün geliştirme danışmanlığı
+      audience:
+        - Ürün fikri olan girişimciler ve tasarımcılar
+        - Özel parça ihtiyacı olan işletmeler
+        - Maket ve prototip ihtiyacı olan projeler
+      seoTitle: 3D Baskı ve Dijital Üretim — Prototip ve Ürün Geliştirme Desteği
+      seoDescription: 3D baskı ile prototipleme, malzeme ve teknoloji seçimi, test-revizyon planı ve fiziksel ürün geliştirme danışmanlığı.
+      focusKeyword: 3D baskı prototip
+    en:
+      title: 3D Printing & Digital Fabrication
+      summary: 3D printing guidance and production support to turn ideas into prototypes and digital designs into physical products.
+      intro: Drawing on my experience with the Deker3D venture, I support the journey from digital design to a prototype you can hold. We choose the right technology and material together and plan the test-and-revise cycle.
+      includes:
+        - Evaluating prototype and custom part ideas
+        - 3D design and print preparation
+        - Technology and material selection (PLA, PETG, resin and more)
+        - Prototype testing and revision plan
+        - Physical product development guidance
+      audience:
+        - Founders and designers with a product idea
+        - Businesses needing custom parts
+        - Projects needing models and prototypes
+      seoTitle: 3D Printing & Digital Fabrication — Prototyping and Product Development
+      seoDescription: 3D printing prototypes, technology and material selection, test-and-revise planning and physical product development guidance.
+      focusKeyword: 3D printing prototype

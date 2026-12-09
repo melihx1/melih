@@ -334,12 +334,17 @@ t.tr.nav.services = 'Hizmetler';
 t.en.nav.services = 'Services';
 
 t.tr.services = {
-  title: 'Küçük İşletmeler İçin Hizmetler — QR Menü, Mekan Tanıtımı, Drone ve Profesyonel Çekim',
+  title: 'Hizmetler — QR Menü, Drone Çekimi, Web Geliştirme, Yapay Zekâ ve SEO | Melihcan',
   description:
-    'Esnaf ve küçük işletmeler için QR menü, mekan tanıtım videosu, drone çekimi, profesyonel fotoğraf-video çekimi ve işletme web sitesi hizmetleri.',
-  h1: 'Küçük İşletmeler İçin Hizmetler',
+    'Küçük işletmeler için QR menü, mekan tanıtımı, drone ve profesyonel çekim; dijital platform geliştirme, yapay zekâ ve otomasyon, SEO ve 3D baskı hizmetleri.',
+  h1: 'Hizmetler',
   lead:
-    'Kafe, restoran, mağaza ya da salon… İşletmenizin dijitalde doğru görünmesi için menüden tanıtım filmine, havadan çekimden web sitesine kadar uçtan uca destek veriyorum.',
+    'Esnafın dijitalde doğru görünmesinden yeni bir dijital ürünün hayata geçmesine kadar; çekimden web geliştirmeye, yapay zekâdan SEO’ya uzanan hizmetler.',
+  groups: {
+    smb: { title: 'Küçük işletmeler için', lead: 'Kafe, restoran, mağaza ve salonların dijitalde güçlü görünmesi için menüden tanıtım filmine, havadan çekimden web sitesine.' },
+    digital: { title: 'Dijital proje ve danışmanlık', lead: 'Çalışma alanlarımdaki deneyimle; fikir geliştirmeden platform kurulumuna, otomasyondan görünürlüğe.' },
+  },
+  related: 'İlgili hizmet',
   homeTitle: 'Küçük işletmeler için',
   homeLead: 'Esnafın dijitalde güçlü görünmesi için QR menü, tanıtım çekimleri ve web çözümleri.',
   all: 'Tüm hizmetler',
@@ -358,6 +363,7 @@ t.tr.services = {
     ['Birden fazla hizmeti birlikte alabilir miyim?', 'Evet. Örneğin mekan tanıtım çekimi, QR menü fotoğrafları ve drone görüntüleri aynı çekim gününde planlanabilir.'],
     ['Drone çekimi her yerde yapılabilir mi?', 'Hayır. Drone uçuşları yasal düzenlemelere ve uçuş bölgesi kısıtlamalarına tabidir. Çekim öncesinde konumun uygunluğu ve gerekli izinler birlikte kontrol edilir.'],
     ['QR menüdeki fiyatları sonradan değiştirebilir miyim?', 'Evet. Menü, fiyat ve ürün değişikliklerinin kolayca yansıtılabileceği şekilde hazırlanır.'],
+    ['Sadece küçük işletmelerle mi çalışıyorsunuz?', 'Hayır. Girişimciler, markalar ve dijital ürün geliştirmek isteyen ekiplerle de; platform geliştirme, yapay zekâ ve otomasyon, SEO ve 3D baskı gibi konularda çalışıyorum.'],
   ],
   cta: 'Teklif iste',
   ctaTitle: 'İşletmeniz için konuşalım',
@@ -368,12 +374,17 @@ t.tr.services = {
 };
 
 t.en.services = {
-  title: 'Services for Small Businesses — QR Menus, Venue Promos, Drone and Professional Shoots',
+  title: 'Services — QR Menus, Drone Filming, Web Development, AI and SEO | Melihcan',
   description:
-    'QR menus, venue promo videos, drone filming, professional photo and video production and business websites for local shops and small businesses.',
-  h1: 'Services for Small Businesses',
+    'QR menus, venue promos, drone and professional shoots for small businesses, plus digital platform development, AI and automation, SEO and 3D printing.',
+  h1: 'Services',
   lead:
-    'Café, restaurant, shop or salon — I offer end-to-end support to help your business look right online, from menus and promo films to aerial footage and websites.',
+    'From helping local businesses look right online to bringing a new digital product to life — shoots, web development, AI and SEO.',
+  groups: {
+    smb: { title: 'For small businesses', lead: 'Menus, promo films, aerial footage and websites that help cafés, restaurants, shops and salons stand out online.' },
+    digital: { title: 'Digital projects & consulting', lead: 'Drawing on my focus areas — from developing ideas and building platforms to automation and visibility.' },
+  },
+  related: 'Related service',
   homeTitle: 'For small businesses',
   homeLead: 'QR menus, promo shoots and web solutions that help local businesses stand out online.',
   all: 'All services',
@@ -392,6 +403,7 @@ t.en.services = {
     ['Can I combine several services?', 'Yes. For example, a venue promo shoot, QR menu photos and drone footage can all be planned for the same shoot day.'],
     ['Can drone filming be done anywhere?', 'No. Drone flights are subject to legal regulations and airspace restrictions. Location suitability and any required permissions are checked together before the shoot.'],
     ['Can I change prices on my QR menu later?', 'Yes. The menu is set up so that price and item changes can be reflected easily.'],
+    ['Do you only work with small businesses?', 'No. I also work with founders, brands and teams building digital products — on platform development, AI and automation, SEO and 3D printing.'],
   ],
   cta: 'Request a quote',
   ctaTitle: 'Let’s talk about your business',
