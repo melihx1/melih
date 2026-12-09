@@ -11,6 +11,7 @@ export const t = {
     switchLabel: 'English',
     skip: 'İçeriğe geç',
     menu: 'Menü',
+    theme: 'Gece / gündüz modu',
     nav: {
       home: 'Ana Sayfa',
       about: 'Hakkımda',
@@ -174,6 +175,7 @@ export const t = {
     switchLabel: 'Türkçe',
     skip: 'Skip to content',
     menu: 'Menu',
+    theme: 'Dark / light mode',
     nav: {
       home: 'Home',
       about: 'About',

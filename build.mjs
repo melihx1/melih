@@ -301,7 +301,7 @@ ${site.googleVerification ? `<meta name="google-site-verification" content="${es
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
-<script>document.documentElement.classList.replace('no-js','js')</script>
+<script>(function(d){d.classList.replace('no-js','js');try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')d.setAttribute('data-theme',t)}catch(e){}})(document.documentElement)</script>
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>
 ${ga}
 </head>
@@ -310,11 +310,14 @@ ${ga}
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="${U.home(lang)}" aria-label="${esc(site.name)} — ${L.nav.home}">melihcan<span>.net</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">${icon('menu', 22)}<span class="sr">${L.menu}</span></button>
     <nav id="site-nav" class="site-nav" aria-label="${L.menu}">
       ${nav}
       <a class="lang-switch" href="${otherHref}" hreflang="${other}" lang="${other}" title="${t[other].langName}">${other.toUpperCase()}</a>
     </nav>
+    <div class="header-actions">
+      <button class="theme-btn" type="button" title="${L.theme}" aria-label="${L.theme}"><span class="i-moon">${icon('moon', 20)}</span><span class="i-sun">${icon('sun', 20)}</span></button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">${icon('menu', 22)}<span class="sr">${L.menu}</span></button>
+    </div>
   </div>
 </header>
 ${crumbHtml}

@@ -17,6 +17,27 @@
     });
   }
 
+  // Gece / gündüz modu
+  const root = document.documentElement;
+  const themeBtn = document.querySelector('.theme-btn');
+  const mq = window.matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : mq.matches);
+  const syncTheme = () => {
+    const dark = isDark();
+    if (themeBtn) themeBtn.setAttribute('aria-pressed', String(dark));
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#0c0c0f' : '#f7f7f8'));
+  };
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const next = isDark() ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) { /* depolama kapalı olabilir */ }
+      syncTheme();
+    });
+    mq.addEventListener?.('change', syncTheme);
+    syncTheme();
+  }
+
   // Yazılar: kategori filtresi
   const filters = document.querySelector('.filters');
   if (filters) {
