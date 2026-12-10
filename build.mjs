@@ -630,17 +630,16 @@ function pageWriting(lang) {
   const L = t[lang];
   const W = L.writing;
   const p = U.writing(lang);
-  const list = postsFor(lang);
+  const list = posts.filter((x) => x.lang === lang);
   const cats = [...new Set(list.map((x) => x.category))];
   const body = `
-<section class="container page-head"><h1>${W.h1}</h1><p class="lead">${W.lead}</p>${
-    lang === 'en' && list.some((x) => x.lang !== 'en') ? `<p class="note">${W.langNote}</p>` : ''
-  }</section>
+<section class="container page-head"><h1>${W.h1}</h1><p class="lead">${W.lead}</p></section>
 <section class="container section-tight">
-  <div class="filters" role="group" aria-label="Kategori" hidden>
+  ${list.length ? '' : `<p class="note writing-empty">${W.soon}</p>`}
+  ${list.length ? `<div class="filters" role="group" aria-label="Kategori" hidden>
     <button type="button" class="chip" data-filter="all" aria-pressed="true">${W.all}</button>
     ${cats.map((c) => `<button type="button" class="chip" data-filter="${esc(c)}" aria-pressed="false">${esc(L.categories[c] || c)}</button>`).join('')}
-  </div>
+  </div>` : ''}
   <div class="grid-3 post-list">${list.map((x) => postCard(x, lang)).join('')}</div>
 </section>`;
   return layout({
