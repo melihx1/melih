@@ -4,7 +4,7 @@ lang: tr
 date: 2026-12-10
 category: ai
 title: Yapay Zekâ ile Sosyal Medya İçeriği Nasıl Hazırlanır? Instagram'ın Yeni Etiket Kuralları
-seoTitle: Yapay Zekâ ile Sosyal Medya İçeriği: Kurallar ve Rehber
+seoTitle: "Yapay Zekâ ile Sosyal Medya İçeriği: Kurallar ve Rehber"
 description: Yapay zekâ ile sosyal medya içeriği hazırlarken nelere dikkat edilmeli? Instagram'ın AI etiket kuralları, doğru kullanım alanları ve işletmeler için pratik rehber.
 focusKeyword: yapay zekâ ile sosyal medya içeriği
 image: ""
