@@ -332,3 +332,12 @@ h3, .h3 { font-size: 1.2rem; }
 .toc a { text-decoration: none; }
 .toc a:hover { text-decoration: underline; }
 .post-body h2[id], .post-body h3[id] { scroll-margin-top: 90px; }
+.badge-free { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); background: var(--accent-soft); }
+.hero-projects { margin-top: 28px; }
+.hero-projects-label { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.hero-projects ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.hero-projects a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); text-decoration: none; font-weight: 500; font-size: .95rem; }
+.hero-projects a:hover { border-color: var(--accent); }
+.hero-projects .badge { font-size: .68rem; padding: 1px 8px; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #16a34a; box-shadow: 0 0 0 3px color-mix(in srgb, #16a34a 25%, transparent); }
+.projects-home { padding-top: clamp(16px, 3vw, 32px); }

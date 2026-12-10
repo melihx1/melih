@@ -16,6 +16,9 @@ socials:
   - name: Tatil Hesap
     icon: globe
     url: https://tatilhesap.com
+  - name: Güncel Vergiler
+    icon: globe
+    url: https://guncelvergiler.com
 # Google Analytics 4 ölçüm kimliği (örn. G-XXXXXXXXXX). Boş bırakılırsa analiz kodu eklenmez.
 ga4Id: ""
 # Google Search Console HTML etiketi doğrulama kodu (yalnızca content="..." içindeki değer).

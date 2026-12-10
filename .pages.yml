@@ -142,6 +142,10 @@ content:
         label: Ana sayfada öne çıkar
         type: boolean
         default: false
+      - name: free
+        label: Ücretsiz (kartta "Ücretsiz" etiketi gösterilir)
+        type: boolean
+        default: false
       - name: status
         label: Durum
         type: select

@@ -343,6 +343,7 @@ ${body}
 
 // ---------------------------------------------------------------- bileşenler
 const statusBadge = (s, lang) => `<span class="badge badge-${s}">${t[lang].status[s]}</span>`;
+const freeBadge = (p, lang) => (p.free ? `<span class="badge badge-free">${t[lang].projects.free}</span>` : '');
 const projectImage = (p, lang, opts) =>
   p.image ? picture(p.image, p[lang]?.imageAlt || p[lang]?.title, opts) : `<img src="${p._cover}" alt="${esc(p[lang]?.imageAlt || p[lang]?.title)}" width="1200" height="675" loading="lazy" decoding="async">`;
 const postImage = (p, opts) =>
@@ -354,7 +355,7 @@ function projectCard(p, lang) {
   return `<article class="card project-card">
   <a class="card-media" href="${U.project(lang, p.slug)}" tabindex="-1" aria-hidden="true">${projectImage(p, lang, { sizes: '(min-width: 900px) 560px, 100vw' })}</a>
   <div class="card-body">
-    <div class="card-meta">${statusBadge(p.status, lang)}</div>
+    <div class="card-meta">${statusBadge(p.status, lang)}${freeBadge(p, lang)}</div>
     <h3><a href="${U.project(lang, p.slug)}">${esc(c.title)}</a></h3>
     <p>${esc(c.summary)}</p>
     <dl class="mini-dl"><dt>${L.projects.purpose}</dt><dd>${esc(c.purpose)}</dd>${
@@ -434,6 +435,7 @@ function pageHome(lang) {
   const H = L.home;
   const p = U.home(lang);
   const featured = projects.filter((x) => x.featured).slice(0, 3);
+  const live = projects.filter((x) => x.status === 'active' && x.url);
   const latest = postsFor(lang).slice(0, 3);
   const body = `
 <section class="hero container">
@@ -445,9 +447,17 @@ function pageHome(lang) {
       <a class="btn btn-primary" href="${U.projects(lang)}">${H.ctaProjects} ${icon('arrow', 16)}</a>
       <a class="btn" href="${U.contact(lang)}">${H.ctaCollab}</a>
     </div>
+    ${live.length ? `<div class="hero-projects"><p class="hero-projects-label">${H.liveLabel}</p><ul>${live
+      .map((x) => `<li><a href="${U.project(lang, x.slug)}"><span class="live-dot" aria-hidden="true"></span>${esc((x[lang] || x.tr).title)}${x.free ? ` <span class="badge badge-free">${L.projects.free}</span>` : ''}</a></li>`)
+      .join('')}</ul></div>` : ''}
   </div>
   <figure class="hero-photo">${picture(site.photo, site.photoAlt?.[lang] || site.name, { sizes: '(min-width: 900px) 420px, 80vw', eager: true })}</figure>
 </section>
+<section class="container section projects-home" id="projeler">
+  ${sectionHead(H.projectsTitle, H.projectsLead, U.projects(lang), H.projectsAll)}
+  <div class="${featured.length >= 3 ? 'grid-3' : 'grid-2'}">${featured.map((x) => projectCard(x, lang)).join('')}</div>
+</section>
+
 <section class="container section-tight">${stepsHtml(lang)}</section>
 
 <section class="container section">
@@ -460,11 +470,6 @@ function pageHome(lang) {
 <section class="container section">
   ${sectionHead(L.services.homeTitle, L.services.homeLead, U.services(lang), L.services.all)}
   <div class="grid-services">${services.filter((x) => x.group === 'smb').map((x) => serviceCard(x, lang)).join('')}</div>
-</section>
-
-<section class="container section">
-  ${sectionHead(H.projectsTitle, '', U.projects(lang), H.projectsAll)}
-  <div class="grid-2">${featured.map((x) => projectCard(x, lang)).join('')}</div>
 </section>
 
 <section class="container section">
@@ -584,7 +589,7 @@ function pageProject(x, lang) {
   const body = `
 <article class="container project-page">
   <header class="page-head">
-    <div class="card-meta">${statusBadge(x.status, lang)}</div>
+    <div class="card-meta">${statusBadge(x.status, lang)}${freeBadge(x, lang)}</div>
     <h1>${esc(c.title)}</h1>
     <p class="lead">${esc(c.summary)}</p>
   </header>

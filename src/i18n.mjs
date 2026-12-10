@@ -37,7 +37,9 @@ export const t = {
       areasTitle: 'Çalışma alanlarım',
       areasLead: 'Farklı disiplinleri bir araya getirerek fikirleri uygulanabilir ürünlere dönüştürüyorum.',
       areasAll: 'Tüm çalışma alanları',
-      projectsTitle: 'Öne çıkan projeler',
+      projectsTitle: 'Projelerim',
+      projectsLead: 'Fikir aşamasından yayına taşıdığım, gerçek kullanıcılara açık projeler.',
+      liveLabel: 'Yayındaki projelerim',
       projectsAll: 'Tüm projeler',
       photoTitle: 'Fotoğraf',
       photoText:
@@ -57,7 +59,7 @@ export const t = {
       lead: 'Merhaba, ben Melihcan. Fikirleri keşfetmeyi, geliştirmeyi ve onları gerçeğe dönüştürmeyi seven biriyim.',
       body: [
         'Türkiye’de doğdum. Trakya Üniversitesi’nde Radyo, Televizyon ve Sinema alanında, kamera arkası üzerine eğitim aldım. Bu eğitim bana bir işin görünen yüzünün arkasındaki planlamayı, ekip çalışmasını ve görsel anlatımın gücünü öğretti.',
-        'Zamanla ilgim teknolojiye, dijital ürünlere ve girişimciliğe yöneldi. 3D baskı ve dijital üretim üzerine Deker3D girişimini geliştirdim. Bugün aktif web projem Tatil Hesap üzerinde çalışıyor; yapay zekâ, otomasyon ve dijital iş modelleri üzerine araştırmalar yapıyorum.',
+        'Zamanla ilgim teknolojiye, dijital ürünlere ve girişimciliğe yöneldi. 3D baskı ve dijital üretim üzerine Deker3D girişimini geliştirdim. Bugün aktif web projelerim Tatil Hesap ve tamamen ücretsiz kullanılabilen Güncel Vergiler üzerinde çalışıyor; yapay zekâ, otomasyon ve dijital iş modelleri üzerine araştırmalar yapıyorum.',
         'Kendimi tek bir meslek etiketiyle tanımlamak yerine farklı disiplinleri bir araya getiren biri olarak görüyorum. Bir fikri analiz etmek, sorunun özünü bulmak ve onu uygulanabilir bir ürüne dönüştürmek beni en çok heyecanlandıran şey.',
         'Bu site; ürettiklerimi, öğrendiklerimi ve gelecekte birlikte geliştirebileceğimiz projeleri bir araya getirdiğim kişisel dijital merkezim.',
       ],
@@ -65,7 +67,7 @@ export const t = {
       facts: [
         ['Eğitim', 'Trakya Üniversitesi — Radyo, Televizyon ve Sinema (kamera arkası)'],
         ['Odak', 'Teknoloji, dijital girişimcilik ve yaratıcı üretim'],
-        ['Aktif proje', 'Tatil Hesap'],
+        ['Aktif projeler', 'Tatil Hesap, Güncel Vergiler'],
         ['Dil', 'Türkçe'],
       ],
       approachTitle: 'Yaklaşımım',
@@ -81,13 +83,14 @@ export const t = {
     projects: {
       title: 'Projeler — Melihcan’ın Dijital Projeleri ve Girişimleri',
       description:
-        'Melihcan’ın geliştirdiği dijital projeler ve girişimler: aktif web projesi Tatil Hesap ve 3D baskı girişimi Deker3D.',
+        'Melihcan’ın geliştirdiği dijital projeler: aktif web projeleri Tatil Hesap ve ücretsiz Güncel Vergiler ile 3D baskı girişimi Deker3D.',
       h1: 'Projeler',
       lead: 'Geliştirdiğim web projeleri ve girişimler. Her proje, bir fikrin keşfedilip gerçeğe dönüştürülme sürecinin bir parçası.',
       purpose: 'Amaç',
       status: 'Durum',
       tech: 'Teknolojiler',
       link: 'Bağlantı',
+      free: 'Ücretsiz',
       visit: 'Projeyi ziyaret et',
       details: 'Detaylar',
       back: 'Tüm projeler',
@@ -201,7 +204,9 @@ export const t = {
       areasTitle: 'Focus areas',
       areasLead: 'I combine different disciplines to turn ideas into products that can actually be built.',
       areasAll: 'All focus areas',
-      projectsTitle: 'Featured projects',
+      projectsTitle: 'My projects',
+      projectsLead: 'Projects I have taken from idea to launch, open to real users today.',
+      liveLabel: 'Live projects',
       projectsAll: 'All projects',
       photoTitle: 'Photography',
       photoText:
@@ -221,7 +226,7 @@ export const t = {
       lead: 'Hi, I’m Melihcan. I enjoy discovering ideas, developing them and turning them into reality.',
       body: [
         'I was born in Turkey. At Trakya University I studied Radio, Television and Film, focusing on behind-the-camera work. That education taught me about the planning, teamwork and visual storytelling that sit behind everything you see on screen.',
-        'Over time my interest shifted towards technology, digital products and entrepreneurship. I built Deker3D, a venture focused on 3D printing and digital fabrication. Today I am working on my live web project Tatil Hesap and researching AI, automation and digital business models.',
+        'Over time my interest shifted towards technology, digital products and entrepreneurship. I built Deker3D, a venture focused on 3D printing and digital fabrication. Today I am working on my live web projects Tatil Hesap and the completely free Güncel Vergiler, and researching AI, automation and digital business models.',
         'Rather than defining myself by a single job title, I see myself as someone who brings different disciplines together. Analysing an idea, finding the core of a problem and turning it into a usable product is what excites me most.',
         'This site is my personal digital hub — a place that brings together what I make, what I learn and the projects we might build together in the future.',
       ],
@@ -229,7 +234,7 @@ export const t = {
       facts: [
         ['Education', 'Trakya University — Radio, Television and Film (behind the camera)'],
         ['Focus', 'Technology, digital entrepreneurship and creative production'],
-        ['Current project', 'Tatil Hesap'],
+        ['Current projects', 'Tatil Hesap, Güncel Vergiler'],
         ['Language', 'Turkish'],
       ],
       approachTitle: 'My approach',
@@ -245,13 +250,14 @@ export const t = {
     projects: {
       title: 'Projects — Digital Projects and Ventures by Melihcan',
       description:
-        'Digital projects and ventures built by Melihcan, including the live web project Tatil Hesap and the 3D printing venture Deker3D.',
+        'Digital projects by Melihcan: the live web projects Tatil Hesap and the free Güncel Vergiler, plus the 3D printing venture Deker3D.',
       h1: 'Projects',
       lead: 'Web projects and ventures I have built. Each one is part of the process of discovering an idea and making it real.',
       purpose: 'Purpose',
       status: 'Status',
       tech: 'Technologies',
       link: 'Link',
+      free: 'Free',
       visit: 'Visit project',
       details: 'Details',
       back: 'All projects',

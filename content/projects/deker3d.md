@@ -1,6 +1,6 @@
 ---
 slug: deker3d
-order: 2
+order: 3
 coverStyle: layers
 featured: true
 status: archived
